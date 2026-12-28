@@ -56,6 +56,7 @@ export function CommandPalette({
   onGo,
   onToggleTheme,
   onToggleFocus,
+  onOpenProfiles,
 }: {
   open: boolean;
   onClose: () => void;
@@ -64,6 +65,7 @@ export function CommandPalette({
   onGo: (page: string, idx?: number) => void;
   onToggleTheme: () => void;
   onToggleFocus: () => void;
+  onOpenProfiles?: () => void;
 }) {
   const [query, setQuery] = useState("");
   const [active, setActive] = useState(0);
@@ -95,6 +97,18 @@ export function CommandPalette({
         keywords: "placement level test تعیین سطح",
         run: () => onGo("diagnostic"),
       },
+      ...(onOpenProfiles
+        ? [
+            {
+              id: "act:profiles",
+              title: "Learner profiles & Sync",
+              subtitle: "مدیریت کاربران، تغییر پروفایل و همگام‌سازی",
+              badge: "Action",
+              keywords: "user profile account switch sync کاربر پروفایل اکانت",
+              run: onOpenProfiles,
+            },
+          ]
+        : []),
     ];
     const lessons: CommandItem[] = (course || []).map((l, i) => ({
       id: "lesson:" + i,
@@ -113,7 +127,7 @@ export function CommandPalette({
       run: () => onGo("grammar"),
     }));
     return [...workspaceCommands(onGo), ...actions, ...lessons, ...topics];
-  }, [course, grammarTopics, onGo, onToggleTheme, onToggleFocus]);
+  }, [course, grammarTopics, onGo, onToggleTheme, onToggleFocus, onOpenProfiles]);
 
   const matches = useMemo(() => filterCommands(items, query, 12), [items, query]);
 

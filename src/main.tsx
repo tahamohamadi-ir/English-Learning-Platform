@@ -1,6 +1,7 @@
 /// <reference types="vite/client" />
 import { Conversation } from "./components/Conversation";
 import { CommandPalette } from "./components/CommandPalette";
+import { ProfileModal, LearnerProfile } from "./components/ProfileModal";
 import { DEFAULT_MODELS, formatContext, isFreeModel, providerLabel } from "./lib/providers";
 import { ListeningDetails } from "./components/ListeningDetails";
 import { SoundPairs } from "./components/SoundPairs";
@@ -301,7 +302,65 @@ function header(k, t, desc = "") {
 }
 let focusMode = false;
 let paletteOpen = false;
+let profileModalOpen = false;
 let appHealth: any = null;
+let profilesState: { activeId: string; profiles: LearnerProfile[] } = {
+  activeId: "default",
+  profiles: [
+    {
+      id: "default",
+      name: "Taha",
+      targetBand: 7.0,
+      avatarColor: "#ffd496",
+      rev: 0,
+      day: 1,
+      xp: 0,
+      active: true,
+    },
+  ],
+};
+function currentProfile(): LearnerProfile {
+  return (
+    profilesState.profiles.find((p) => p.id === profilesState.activeId) ||
+    profilesState.profiles[0]
+  );
+}
+async function flushSave() {
+  clearTimeout(timer);
+  while (saving) {
+    await new Promise((r) => setTimeout(r, 40));
+  }
+  if (dirty && !locked) {
+    await sync();
+  }
+}
+async function switchProfile(profileId: string) {
+  const res = await api("profiles/" + profileId + "/select", {});
+  profilesState = { activeId: res.activeId, profiles: res.profiles };
+  rev = res.state.rev;
+  s = { ...initial, ...res.state.body };
+  dirty = false;
+  locked = false;
+  status = "Saved";
+  task = "";
+  idx = 0;
+  page = "today";
+  refresh();
+  window.scrollTo(0, 0);
+}
+function applySyncResult(res: any) {
+  if (res?.profiles) {
+    profilesState = res.profiles;
+  }
+  if (res?.state) {
+    rev = res.state.rev;
+    s = { ...initial, ...res.state.body };
+    dirty = false;
+    locked = false;
+    status = "Saved";
+  }
+  refresh();
+}
 function toggleTheme() {
   const next =
     document.documentElement.dataset.theme === "dark" ? "light" : "dark";
@@ -339,7 +398,10 @@ function App() {
         e.preventDefault();
         toggleFocus();
       } else if (e.key === "Escape") {
-        if (paletteOpen) {
+        if (profileModalOpen) {
+          profileModalOpen = false;
+          refresh();
+        } else if (paletteOpen) {
           paletteOpen = false;
           refresh();
         } else if (mobile) {
@@ -418,14 +480,26 @@ function App() {
             </React.Fragment>
           );
         })}
-        <div className="profile">
-          <b>T</b>
-          <div>
-            Taha
-            <br />
-            <small>Academic · Band 7</small>
+        <button
+          type="button"
+          className="profile"
+          aria-label="Manage learner profiles"
+          onClick={() => {
+            profileModalOpen = true;
+            mobile = false;
+            refresh();
+          }}
+        >
+          <b style={{ background: currentProfile().avatarColor || "#ffd496" }}>
+            {(currentProfile().name || "L").charAt(0).toUpperCase()}
+          </b>
+          <div className="profileInfo">
+            <strong>{currentProfile().name}</strong>
+            <small>
+              Academic · Band {Number(currentProfile().targetBand).toFixed(1)}
+            </small>
           </div>
-        </div>
+        </button>
       </aside>
       <main>
         <nav>
@@ -547,6 +621,26 @@ function App() {
         onGo={go}
         onToggleTheme={toggleTheme}
         onToggleFocus={toggleFocus}
+        onOpenProfiles={() => {
+          profileModalOpen = true;
+          refresh();
+        }}
+      />
+      <ProfileModal
+        open={profileModalOpen}
+        onClose={() => {
+          profileModalOpen = false;
+          refresh();
+        }}
+        api={api}
+        profilesData={profilesState}
+        onProfilesChanged={(next) => {
+          profilesState = next;
+          refresh();
+        }}
+        onSwitchProfile={switchProfile}
+        onSyncApplied={applySyncResult}
+        flushSave={flushSave}
       />
     </>
   );
@@ -571,16 +665,20 @@ function Home() {
     .filter((t) => t.score > 0 && t.score < 6.5)
     .sort((a, b) => a.score - b.score)
     .map((t) => [69, 68, 71, 72][t.i]);
-  const priority = errors()
-    .filter(([, v]) => v.day !== d)
-    .map(([, v]) => v.idx)
-    .concat(priorities, s.picks || [])
-    .find(
-      (i) =>
-        priorities.includes(i) ||
-        !s.done[course[i].slug] ||
-        errors().some(([, v]) => v.idx === i),
-    );
+  const priority =
+    course.length > 0
+      ? errors()
+          .filter(([, v]) => v.day !== d)
+          .map(([, v]) => v.idx)
+          .concat(priorities, s.picks || [])
+          .find(
+            (i) =>
+              course[i] &&
+              (priorities.includes(i) ||
+                !s.done[course[i].slug] ||
+                errors().some(([, v]) => v.idx === i)),
+          )
+      : undefined;
   if (priority != null && plan.length === 8 && d % 7 !== 0)
     plan[7] = ["practice", "Coach · targeted practice", plan[7][2], priority];
   const count = plan.filter(([p]) => s.done[d + p]).length;
@@ -601,7 +699,7 @@ function Home() {
       <div className="row">
         <div>
           <div className="eyebrow">YOUR STUDY PLAN</div>
-          <h1>Welcome back, Taha</h1>
+          <h1>Welcome back, {currentProfile().name}</h1>
         </div>
         <div className="step">
           <button disabled={d === 1} onClick={() => change(d - 1)}>
@@ -759,9 +857,14 @@ function Home() {
           <div className="panel">
             <div className="eyebrow">TARGET BAND</div>
             <h1>
-              7.0 <span className="muted">Overall</span>
+              {Number(currentProfile().targetBand).toFixed(1)}{" "}
+              <span className="muted">Overall</span>
             </h1>
-            <p>At least 6.5 in every skill</p>
+            <p>
+              At least{" "}
+              {Math.max(4, Number(currentProfile().targetBand) - 0.5).toFixed(1)}{" "}
+              in every skill
+            </p>
             <button className="link" onClick={() => go("progress")}>
               View progress →
             </button>
@@ -2221,6 +2324,29 @@ function Config() {
         )}
       </div>
       <div className="panel">
+        <div className="row" style={{ flexWrap: "wrap" }}>
+          <div>
+            <h3 style={{ margin: 0 }}>Learner profile &amp; sync</h3>
+            <small className="muted">
+              Active: {currentProfile().name} · Band{" "}
+              {Number(currentProfile().targetBand).toFixed(1)} ·{" "}
+              {profilesState.profiles.length} profile
+              {profilesState.profiles.length === 1 ? "" : "s"}
+            </small>
+          </div>
+          <button
+            type="button"
+            className="primary"
+            onClick={() => {
+              profileModalOpen = true;
+              refresh();
+            }}
+          >
+            Manage profiles &amp; sync
+          </button>
+        </div>
+      </div>
+      <div className="panel">
         <h3>Desktop &amp; shortcuts</h3>
         <p className="muted">
           <code>Ctrl+K</code> Quick jump · <code>Alt+T</code> Light / Dark theme ·{" "}
@@ -3313,6 +3439,12 @@ async function boot() {
   [course, tracks, books, state] = await Promise.all(
     ["course", "tracks", "books", "state"].map((x) => api(x)),
   );
+  try {
+    const p = await api("profiles");
+    if (p?.profiles?.length) {
+      profilesState = p;
+    }
+  } catch {}
   rev = state.rev;
   s = { ...initial, ...state.body };
   createRoot(document.getElementById("root")!).render(<App />);

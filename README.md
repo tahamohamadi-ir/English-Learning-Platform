@@ -22,6 +22,10 @@
 | --- | --- |
 | ![Settings Free Models](docs/screenshots/settings-openrouter-dark.png) | ![Writing Light](docs/screenshots/writing-light.png) |
 
+| Multi-User Learner Profiles & Local-First Sync |
+| --- |
+| ![Learner Profiles](docs/screenshots/profiles-modal-dark.png) |
+
 ---
 
 ## Key Features
@@ -55,6 +59,8 @@
 - **Offline Persian font (`Vazirmatn`)**, **Alpine Daylight** (Light) & **Midnight Fjord** (Dark) themes, responsive mobile layout (`390×844` with zero horizontal overflow), and styled native controls.
 - **LAN phone pairing** (`Pair phone.cmd`) using ephemeral per-session TLS certificates and a 10-minute one-time PIN.
 - **ZIP Backup & Restore** containing progress, mistake logs, assessments, and local recordings.
+- **Multi-User Profiles & Local-First Sync Protocol v1** (`backend/profiles.py`, `src/components/ProfileModal.tsx`): create, switch, rename, delete, and customize multiple learner profiles (each with its own name, avatar color, target band, and completely isolated SQLite study progress; legacy single-user `progress` migrates automatically with zero loss). Sync across devices offline via **Export/Import JSON snapshot merge** or connect an optional **Remote Sync Server URL** (HTTPS/localhost, bearer token stored in OS Keyring) with deterministic, non-destructive merging (`day`, `done`, `cards`, `correctionLog`, `draft`, `mocks`, etc.).
+- **Fresh-clone safety:** `GET /api/course` returns `[]` cleanly when `private/course.json` is absent, so the app opens without crashing on fresh GitHub clones.
 
 ---
 
@@ -68,7 +74,8 @@ English-Learning-Platform/
 │   ├── lib/                  # Domain logic, FSRS queues, reading/listening banks, AI provider helpers
 │   └── styles/               # Alpine Daylight (Light) & Midnight Fjord (Dark) design tokens & CSS
 ├── backend/
-│   ├── server.py             # FastAPI local server, SQLite state, /api/health, /api/providers
+│   ├── server.py             # FastAPI local server, SQLite state, /api/health, /api/providers, /api/profiles, /api/sync/*
+│   ├── profiles.py           # Multi-user learner profiles & non-destructive Sync Protocol v1 merge engine
 │   ├── launch.py             # Local Windows launcher (browser & LAN pairing mode)
 │   ├── ai_providers.py       # Multi-provider router (OpenRouter, OpenCode Zen, Gemini, OpenAI, Custom)
 │   ├── examiner.py           # Writing & Speaking rubric evaluator + acoustic evidence

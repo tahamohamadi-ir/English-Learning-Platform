@@ -5,6 +5,7 @@ from starlette.background import BackgroundTask
 from study_archive import files_lock,write_archive,read_archive
 from typing import Literal
 import ai_providers
+import profiles
 import tts_engine
 import httpx, keyring, uvicorn
 from fastapi import FastAPI, UploadFile, HTTPException, Request
@@ -27,6 +28,7 @@ with db.begin() as c:
         "CREATE TABLE IF NOT EXISTS progress(id INTEGER PRIMARY KEY, rev INTEGER, body TEXT)"
     )
     c.exec_driver_sql("INSERT OR IGNORE INTO progress VALUES(1,0,'{}')")
+profiles.ensure_schema(db)
 app = FastAPI(docs_url=None, redoc_url=None, openapi_url=None)
 lock = threading.Lock()
 lan = False
@@ -112,9 +114,8 @@ async def pair(req: Request):
 
 @app.get("/api/state")
 def state():
-    with db.connect() as c:
-        rev, body = c.exec_driver_sql("SELECT rev,body FROM progress WHERE id=1").one()
-    return dict(rev=rev, body=json.loads(body))
+    data_state = profiles.get_state(db)
+    return dict(rev=data_state["rev"], body=data_state["body"])
 
 
 class Save(BaseModel):
@@ -124,18 +125,92 @@ class Save(BaseModel):
 
 @app.put("/api/state")
 def save(s: Save):
-    with db.begin() as c:
-        if not c.execute(
-            text("UPDATE progress SET rev=rev+1,body=:b WHERE id=1 AND rev=:r"),
-            dict(b=json.dumps(s.body), r=s.rev),
-        ).rowcount:
-            raise HTTPException(409, "Newer version on another device")
-    return s.rev + 1
+    return profiles.save_state(db, s.rev, s.body)
+
+
+class ProfileCreate(BaseModel):
+    name: str
+    targetBand: float = 7.0
+    avatarColor: str = "#ffd496"
+    activate: bool = True
+
+
+class ProfileUpdate(BaseModel):
+    name: str | None = None
+    targetBand: float | None = None
+    avatarColor: str | None = None
+    syncUrl: str | None = None
+
+
+@app.get("/api/profiles")
+def get_profiles():
+    return profiles.list_profiles(db)
+
+
+@app.post("/api/profiles")
+def create_profile_route(p: ProfileCreate):
+    return profiles.create_profile(
+        db,
+        name=p.name,
+        target_band=p.targetBand,
+        avatar_color=p.avatarColor,
+        activate=p.activate,
+    )
+
+
+@app.patch("/api/profiles/{profile_id}")
+def update_profile_route(profile_id: str, p: ProfileUpdate):
+    return profiles.update_profile(
+        db,
+        profile_id,
+        name=p.name,
+        target_band=p.targetBand,
+        avatar_color=p.avatarColor,
+        sync_url=p.syncUrl,
+    )
+
+
+@app.delete("/api/profiles/{profile_id}")
+def delete_profile_route(profile_id: str):
+    return profiles.delete_profile(db, profile_id)
+
+
+@app.post("/api/profiles/{profile_id}/select")
+def select_profile_route(profile_id: str):
+    return profiles.select_profile(db, profile_id)
+
+
+@app.post("/api/profiles/{profile_id}/sync-token")
+def set_profile_sync_token(profile_id: str, body: dict):
+    if lan:
+        raise HTTPException(403)
+    profiles.get_profile(db, profile_id)
+    profiles.save_sync_token(profile_id, str(body.get("token") or ""))
+    return profiles.list_profiles(db)
+
+
+@app.get("/api/sync/snapshot")
+def sync_snapshot_route():
+    return profiles.export_snapshot(db)
+
+
+@app.post("/api/sync/merge")
+def sync_merge_route(snapshot: dict):
+    merged = profiles.merge_snapshot(db, snapshot)
+    return {"snapshot": merged, "profiles": profiles.list_profiles(db), "state": profiles.get_state(db)}
+
+
+@app.post("/api/sync/remote")
+def sync_remote_route():
+    return profiles.sync_with_remote(db)
 
 
 @app.get("/api/course")
 def course():
-    return FileResponse(data / "course.json")
+    course_file = data / "course.json"
+    if not course_file.is_file():
+        return JSONResponse([])
+    return FileResponse(course_file)
 
 
 @app.get("/api/tracks")

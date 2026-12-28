@@ -337,27 +337,57 @@ aside button b {
   font-weight: 700;
   line-height: 1.4;
 }
+aside button.profile,
 .profile {
+  width: 100%;
   margin-top: auto;
+  border: 0;
   border-top: 1px solid var(--sidebar-border);
-  padding: 16px 10px 0;
+  border-radius: 0;
+  background: none;
+  color: var(--sidebar-ink);
+  padding: 14px 10px 4px;
   display: flex;
   align-items: center;
+  justify-content: flex-start;
+  text-align: start;
   gap: 12px;
 }
+aside button.profile:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+}
 .profile b {
+  margin-left: 0;
   background: #ffd496;
-  color: #203132;
+  color: #162426;
   border-radius: 50%;
   width: 38px;
   height: 38px;
   display: grid;
   place-items: center;
   flex-shrink: 0;
+  font-size: 16px;
+}
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+  line-height: 1.3;
+}
+.profileInfo strong {
+  color: #ffffff;
+  font-size: 14px;
+  max-width: 140px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 .profile small {
   color: var(--sidebar-muted);
   margin-left: 0;
+  font-size: 11.5px;
 }
 main {
   margin-left: 236px;
@@ -1920,6 +1950,153 @@ details.quizHint .gKey {
   justify-content: space-between;
   gap: 10px;
   margin: 6px 0;
+}
+.profileModal {
+  width: min(640px, 100%);
+  max-height: 86vh;
+  display: flex;
+  flex-direction: column;
+}
+.profileModalHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 20px 10px;
+}
+.profileModalHead h2 {
+  margin: 2px 0 0;
+}
+.profileTabs {
+  display: flex;
+  gap: 6px;
+  padding: 0 20px 12px;
+  border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.profileModalBody {
+  padding: 16px 20px 20px;
+  overflow: auto;
+}
+.profileAlert {
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font-size: 13.5px;
+}
+.profileAlert.ok {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent);
+}
+.profileAlert.error {
+  background: var(--danger-bg);
+  color: var(--danger-ink);
+  border: 1px solid var(--danger-ink);
+}
+.profileList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.profileCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+.profileCard.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.profileCard small {
+  color: var(--ink-muted);
+  margin-left: 0;
+  display: block;
+}
+.profileCardActions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.profileCardActions button {
+  margin: 0;
+  padding: 7px 10px;
+}
+.profileAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #162426;
+  font-weight: 800;
+  font-size: 17px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.activeBadge {
+  background: var(--accent);
+  color: var(--accent-on);
+  border-color: var(--accent);
+  margin-inline-start: 6px;
+}
+.profileEditForm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.profileCreateBox {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+.profileCreateBox h3 {
+  margin: 0 0 8px;
+}
+.colorSwatches {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.swatch {
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  margin: 0;
+  border-radius: 50%;
+  border: 2px solid transparent;
+}
+.swatch.chosen {
+  border-color: var(--ink);
+  transform: scale(1.12);
+}
+.syncBox code {
+  background: var(--surface-soft);
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  padding: 1px 5px;
+  font-size: 0.88em;
+}
+.syncUploadLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-weight: 600;
+  cursor: pointer;
+  margin: 3px;
+}
+.syncUploadLabel:hover {
+  background: var(--accent);
+  color: var(--accent-on);
 }
 details[open] > summary {
   margin-bottom: 10px;
