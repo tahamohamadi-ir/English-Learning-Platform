@@ -1,0 +1,15 @@
+scarce|adjective|C1|کمیاب، کمتر از حد نیاز|scarce resources|The two hospitals share scarce resources such as specialist equipment.|Clean drinking water becomes scarce during the dry season.
+overlap|verb|C2|هم‌پوشانی داشتن، در بخشی مشترک بودن|overlap considerably|The duties of the two departments overlap considerably.|Do the two courses overlap in content?
+feasible|adjective|C1|عملی، امکان‌پذیر|technically feasible|A solar roof is technically feasible, but the initial cost is high.|Is it feasible to complete the survey before June?
+affluent|adjective|C1|مرفه، ثروتمند|affluent households|She grew up in an affluent family near Bristol.|More affluent households can afford to install solar panels.
+finite|adjective|C2|محدود، متناهی|a finite amount of|Fossil fuels are finite resources.|The team has a finite amount of time to analyse the data.
+obsolete|adjective|C1|منسوخ، از رده خارج|become obsolete|Some technical skills become obsolete as industries change.|The new system made the old ticket machines obsolete.
+congestion|noun|C1|ازدحام، ترافیک سنگین|ease traffic congestion|A new bypass could ease congestion in the town centre.|Would more frequent trains ease traffic congestion on the main road?
+scarcity|noun|C2|کمیابی، کمبود|water scarcity|Water scarcity has forced farmers to change what they grow.|A scarcity of affordable housing has pushed rents up.
+analytical|adjective|C1|تحلیلی، مبتنی بر تجزیه‌وتحلیل|analytical skills|An analytical mind is useful when comparing conflicting sources.|The programme helps students develop analytical skills.
+inefficient|adjective|C1|ناکارآمد، همراه با اتلاف منابع|an inefficient process|Entering the same figures twice is an inefficient process.|Why are older heating systems often inefficient?
+empirical|adjective|C2|مبتنی بر مشاهده یا آزمایش، تجربی|empirical evidence|There is little empirical evidence to support this claim.|The researchers tested their theory in an empirical study.
+validity|noun|C2|اعتبار، درستی و قابل قبول بودن|question the validity of|Several reviewers question the validity of the conclusions.|A biased sample can undermine the validity of a survey.
+predominant|adjective|C2|غالب، دارای بیشترین سهم یا اهمیت|the predominant form of|Blue was the predominant colour in the survey responses.|Cycling is the predominant form of transport on the island.
+analogous|adjective|C2|مشابه از جنبه‌ای مشخص، قابل قیاس|analogous to|The role of a mentor is analogous to that of a coach.|Researchers found an analogous pattern in coastal communities.
+

@@ -1,0 +1,13 @@
+private/
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.log
+*.pem
+src-tauri/target/
+src-tauri/gen/
+Summit Desktop.exe
+

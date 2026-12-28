@@ -1,0 +1,53 @@
+site|محل، مکان|a suitable site|The council has found a suitable site for a new school.|The former factory site now houses a public library.
+federal|فدرال، مربوط به دولت مرکزی در نظام فدرالی|federal funding|The state applied for federal funding to repair its bridges.|The new rules apply only to federal agencies.
+beginning|آغاز، شروع|at the beginning of|Students take a short test at the beginning of each term.|The first rainfall marked the beginning of the planting season.
+master|استاد، فرد بسیار ماهر|a master of|The novelist was a master of suspense.|It took years of practice to become a master of the craft.
+mental|ذهنی، روانی|mental health|Regular exercise can improve mental health.|The teacher encouraged pupils to practise mental arithmetic.
+profile|شرح ویژگی‌ها، نمایه|a detailed profile|The survey provides a detailed profile of local residents.|Each applicant created a short profile outlining their experience.
+climate|اقلیم، آب‌وهوای بلندمدت یک منطقه|a mild climate|The island has a mild climate throughout the year.|Farmers are adapting to a warmer climate.
+crowd|جمعیت، انبوه مردم|a large crowd|The concert attracted a large crowd despite the rain.|A crowd gathered outside the station.
+domestic|داخلی، مربوط به داخل کشور|domestic demand|Exports rose even as domestic demand fell.|The election campaign focused on domestic issues.
+appropriate|مناسب، متناسب|appropriate for|These materials are appropriate for beginners.|The committee has yet to decide on an appropriate response.
+specifically|به‌طور خاص، مشخصاً|designed specifically for|The course was designed specifically for nurses.|Several residents specifically mentioned noise from the airport.
+mode|حالت، شیوه|mode of transport|Cycling is her preferred mode of transport.|Switch the camera to manual mode before adjusting the exposure.
+deliver|تحویل دادن، رساندن|deliver goods|Local suppliers deliver goods to the market before dawn.|Can you deliver the parcel by Friday?
+unable|ناتوان، قادر نبودن|unable to attend|Several students were unable to attend the lecture.|The researchers were unable to reproduce the result.
+cycle|چرخه|a cycle of|Repeated droughts trapped farmers in a cycle of debt.|The diagram illustrates the life cycle of a butterfly.
+blow|ضربهٔ محکم|a blow to the head|The boxer received a blow to the head.|A single blow from the hammer split the stone.
+importance|اهمیت|the importance of|The study highlights the importance of early intervention.|Parents often attach great importance to school safety.
+depth|عمق، ژرفا|at a depth of|The team found the wreck at a depth of thirty metres.|Water depth varies considerably along this coast.
+protein|پروتئین|a source of protein|Lentils are a source of protein.|The researchers measured the protein content of each sample.
+meanwhile|در همین حال، در این فاصله|meanwhile|The engineers checked the brakes. Meanwhile, the driver inspected the tyres.|Demand rose in the north. Meanwhile, sales in the south remained flat.
+gap|شکاف، فاصله، اختلاف|narrow the gap|Extra tutoring helped narrow the gap between the two groups.|The pay gap widened during the recession.
+procedure|رویه، روش انجام کار|follow the procedure|All staff must follow the procedure for reporting accidents.|The application procedure takes about two weeks.
+commitment|تعهد، پایبندی|a commitment to|The new policy reflects a commitment to equal access.|Learning a language requires sustained commitment.
+ethnic|قومی|ethnic diversity|The festival celebrates the ethnic diversity of the city.|The survey included people from several ethnic groups.
+distinct|متمایز، متفاوت|two distinct groups|The participants fell into two distinct groups.|Each region has its own distinct dialect.
+bold|جسور، شجاعانه|a bold decision|Closing the main road to cars was a bold decision.|The team proposed a bold alternative to the existing plan.
+setting|محیط، بستر|a rural setting|The school offers modern facilities in a rural setting.|We tested the device in a clinical setting.
+array|آرایش منظم، مجموعهٔ مرتب|an array of sensors|An array of sensors recorded changes in temperature.|The telescope uses a large array of mirrors.
+indication|نشانه، علامت|a clear indication of|The queues were a clear indication of strong demand.|There is no indication that prices will fall soon.
+authentic|اصیل، واقعی|authentic materials|The teacher uses authentic materials such as menus and train tickets.|Experts confirmed that the painting was authentic.
+uncertainty|عدم قطعیت، تردید|uncertainty about|There is considerable uncertainty about future demand.|The delay created uncertainty among investors.
+inequality|نابرابری|income inequality|The report examines income inequality across regions.|Affordable childcare could help reduce inequality in the workplace.
+informal|غیررسمی|an informal discussion|The workshop ended with an informal discussion.|This expression is common in informal speech.
+unacceptable|غیرقابل‌قبول|an unacceptable risk|The damaged bridge posed an unacceptable risk to pedestrians.|Residents considered the delays unacceptable.
+straightforward|ساده و روشن، بی‌پیچیدگی|a straightforward process|Registration is a straightforward process that takes five minutes.|The answer seemed straightforward at first.
+cautious|محتاط|cautious about|Analysts remain cautious about predicting future growth.|The committee adopted a cautious approach to reform.
+abundant|فراوان|an abundant supply of|The valley has an abundant supply of fresh water.|Wildflowers are particularly abundant in spring.
+noticeable|محسوس، قابل‌توجه|a noticeable improvement|There was a noticeable improvement in air quality.|The difference became more noticeable after sunset.
+subsidy|یارانه، کمک‌هزینهٔ دولتی|a government subsidy|A government subsidy helped cover installation costs.|Removing the fuel subsidy led to higher fares.
+quantitative|کمّی، مربوط به مقدار یا تعداد|quantitative data|The survey collected quantitative data on travel times.|The team combined interviews with quantitative analysis.
+extinct|منقرض‌شده|become extinct|Some species may become extinct before scientists can study them.|The museum displays models of extinct animals.
+optimization|بهینه‌سازی|process optimization|The company invested in process optimization to reduce waste.|Route optimization helped drivers save fuel.
+unfamiliar|ناآشنا|unfamiliar with|Many visitors were unfamiliar with the ticket system.|Try to infer the meaning of unfamiliar words from context.
+restrictive|محدودکننده|restrictive rules|The school introduced restrictive rules on phone use.|Some tenants found the new conditions too restrictive.
+customary|مرسوم، متداول|it is customary to|In our family, it is customary to share a meal after the ceremony.|The meeting began with the customary introductions.
+abolition|لغو یا برچیدن یک قانون یا نظام|the abolition of|Students campaigned for the abolition of tuition fees.|The exhibition traces the movement for the abolition of slavery.
+blueprint|نقشهٔ فنی، طرح اولیه|a blueprint for|The architect drew a blueprint for the extension.|The report provides a blueprint for reform.
+deviation|انحراف، فاصله از مقدار یا مسیر مورد انتظار|deviation from|Even a small deviation from the route can add an hour to the journey.|The chart shows each value’s deviation from the mean.
+adversity|سختی، شرایط دشوار|in the face of adversity|The community remained united in the face of adversity.|She overcame considerable adversity to complete her degree.
+impartial|بی‌طرف|an impartial observer|An impartial observer attended the hearing.|Judges must remain impartial throughout the trial.
+depreciation|کاهش ارزش، استهلاک|currency depreciation|Currency depreciation made imported goods more expensive.|The budget allows for depreciation of equipment.
+dignity|کرامت، وقار|with dignity|Every resident deserves to be treated with dignity.|She handled the criticism with quiet dignity.
+harmonic|مربوط به هارمونی یا هماهنگی صداها|harmonic structure|The students analysed the harmonic structure of the song.|A subtle harmonic change altered the mood of the piece.

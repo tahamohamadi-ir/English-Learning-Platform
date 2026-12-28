@@ -1,0 +1,42 @@
+A1|can|توانستن|modal verb|could, be able to|can afford|Can you hear me at the back?|We can't afford a bigger flat.
+A1|will|برای بیان آینده، تصمیم یا قول|modal verb|will not, won't|will probably|I will call you after class.|Will the library be open tomorrow?
+A1|be|بودن|verb|am, is, are, was, were, been, being|be ready|Are the children ready?|I want to be a teacher.
+A1|time|زمان، وقت|noun|timing, timely|save time|We don't have much time.|Booking online can save time.
+A1|make|ساختن یا درست کردن|verb|made, making, maker|make breakfast|My father makes breakfast on Sundays.|What did you make in class?
+A1|think|فکر کردن، عقیده داشتن|verb|thought, thinking|think about|What do you think about the new park?|I don't think the shop is open.
+A1|very|خیلی، بسیار|adverb||very useful|This map is very useful.|The rooms weren't very clean.
+A1|take|بردن، همراه خود برداشتن|verb|took, taken, taking|take an umbrella|Take an umbrella with you.|Can you take these books home?
+A1|come|آمدن|verb|came, coming|come home|When will you come home?|My cousins came to dinner.
+A1|look|نگاه کردن|verb|looked, looking|look at|Look at the first picture.|Why are they looking at us?
+A1|find|پیدا کردن|verb|found, finding|find a job|I can't find my keys.|Did your sister find a job?
+A1|thing|چیز، وسیله|noun|things|personal things|Put your things in this bag.|What is that thing on the table?
+A1|please|لطفاً|adverb||please let me know|Can I have some water, please?|Please let me know before Friday.
+A1|play|بازی کردن|verb|played, playing, player|play football|Do you play football after school?|The children are playing in the garden.
+A1|now|اکنون، همین حالا|adverb||right now|Where are you now?|I can't talk right now.
+A1|right|درست، صحیح|adjective|rightly|the right answer|Is this the right train?|You got the right answer.
+A1|a|یک، پیش از اسم مفرد نامعین با صدای آغازین همخوان|article||a university|I need a pen.|She works at a university.
+A1|an|یک، پیش از اسم مفرد نامعین با صدای آغازین واکه|article||an hour|We waited for an hour.|Would you like an apple?
+A1|the|حرف تعریف برای مورد مشخص یا شناخته‌شده|article||the same|Please close the door.|We live on the same street.
+A1|I|من، در جایگاه فاعل|pronoun|me, my, mine, myself|I am|I am from Tehran.|My brother and I study together.
+A1|you|تو یا شما|pronoun|your, yours, yourself, yourselves|you are|Are you ready to leave?|I sent you a message.
+A1|we|ما، در جایگاه فاعل|pronoun|us, our, ours, ourselves|we are|We are on the bus.|Can we sit here?
+A1|they|آن‌ها، یا ضمیر مفرد برای شخصی با جنسیت نامشخص|pronoun|them, their, theirs, themselves|they are|They are my neighbours.|Someone left their coat. Do you think they will come back?
+A1|he|او، ضمیر فاعلی مذکر|pronoun|him, his, himself|he is|He is my uncle.|Does he live nearby?
+A1|she|او، ضمیر فاعلی مؤنث|pronoun|her, hers, herself|she is|She is a student.|Where does she work?
+A1|it|آن، ضمیر برای شیء یا موقعیت|pronoun|its, itself|it is|It is cold outside.|I found your ticket and put it on the desk.
+A1|in|در، داخل یک فضا یا بازه|preposition||in the morning|The keys are in my bag.|Do you study in the morning?
+A1|on|روی سطح یا در روزی مشخص|preposition||on Monday|Your cup is on the table.|We start on Monday.
+A1|at|در نقطه یا ساعت مشخص|preposition||at noon|Let's meet at the station.|The shop closes at noon.
+A1|to|به، به سمت|preposition||go to school|We walk to school.|Is this the train to York?
+A1|from|از، برای نشان دادن مبدأ|preposition||from home|I work from home on Fridays.|Where are you from?
+A1|with|با، همراهِ|preposition||with friends|She lives with friends.|Can I come with you?
+A1|for|برای، نشان‌دهندهٔ گیرنده یا هدف|preposition||for you|This letter is for you.|We need a room for two people.
+A1|of|برای نشان دادن رابطهٔ بین دو اسم یا بخشی از یک کل|preposition||a cup of tea|Would you like a cup of tea?|What is the name of this street?
+A1|and|و، برای پیوند دو جزء|conjunction||friends and family|We invited friends and family.|I washed the fruit and put it in a bowl.
+A1|but|اما، برای بیان تضاد|conjunction||small but useful|The kitchen is small but useful.|I called him, but he didn't answer.
+A1|because|چون، زیرا|conjunction||because it was cold|We stayed inside because it was cold.|Did you leave because you were tired?
+A2|general|کلی، عمومی|adjective|generally, generalise|a general trend|The graph shows a general trend towards smaller households.|Can you give a general description of the area?
+A2|information|اطلاعات|uncountable noun|inform, informative|provide information|The leaflet provides information about local buses.|Where can I get more information?
+B1|support|حمایت کردن، پشتیبانی کردن|verb|supporter, supportive|support a claim|The data support this claim.|How can schools support new teachers?
+B1|research|پژوهش، تحقیق|uncountable noun|researcher, researching|conduct research|The team conducted research into sleep patterns.|Further research is needed to explain the difference.
+B1|show|نشان دادن|verb|showed, shown, showing|show a decrease|The figures show a decrease in sales.|Has the survey shown any change in attitudes?

@@ -1,0 +1,98 @@
+overall|adverb|در مجموع، در کل|overall trend|Overall, nearly half of the students travelled by bus.|Overall, the benefits outweighed the costs.
+annual|adjective|سالانه، سالی یک بار|annual income|Annual income fell slightly in the final year.|The council publishes an annual report on housing.
+impact|noun|تأثیر یا پیامد قابل‌توجه|environmental impact|The road had a significant impact on local trade.|The study examined the environmental impact of tourism.
+primary|adjective|اصلی، نخستین از نظر اهمیت|primary concern|Safety was the primary concern for parents.|The primary aim was to reduce waste.
+solution|noun|راه‌حل|a practical solution|A practical solution would be to extend opening hours.|Is there a cheaper solution to this problem?
+sector|noun|بخش یا حوزه‌ای از اقتصاد یا جامعه|private sector|Most jobs were in the service sector.|She moved from the public sector to a small firm.
+option|noun|گزینه، امکان انتخاب|a viable option|Remote work is a viable option for some employees.|Cycling was the least popular option.
+claim|noun|ادعا|support a claim|The figures do not support this claim.|The author makes a bold claim about automation.
+combine|verb|ترکیب کردن، در کنار هم به کار بردن|combine theory with practice|The courses combine theory with practice.|Can cities combine growth with lower emissions?
+benefit|noun|فایده، مزیت|long-term benefit|The main benefit is a shorter journey.|What is the long-term benefit of this policy?
+produce|verb|تولید کردن، به وجود آوردن|produce electricity|The panels produce electricity even on cloudy days.|Small farms produce most of the local food.
+critical|adjective|بسیار مهم و تعیین‌کننده|a critical role|Transport plays a critical role in regional development.|The first few weeks are critical for new students.
+minor|adjective|جزئی، کم‌اهمیت|minor changes|The new map shows only minor changes.|The difference was relatively minor.
+complex|adjective|پیچیده، دارای اجزای به‌هم‌پیوسته|a complex issue|Housing is a complex issue in large cities.|The causes of migration are complex.
+response|noun|پاسخ، واکنش|in response to|The council acted in response to public pressure.|We received a positive response to the survey.
+link|noun|ارتباط، پیوند|a link between|Researchers found a link between sleep and attention.|The evidence for a direct link remains weak.
+access|noun|دسترسی، امکان استفاده|access to education|Rural communities need better access to education.|The new lift provides access to all floors.
+resource|noun|منبع، امکان در دسترس|a valuable resource|The library is a valuable resource for students.|Water is a scarce resource in this region.
+reform|noun|اصلاح، تغییر برای بهبود یک نظام|education reform|The report calls for education reform.|The main goal of the reform was to improve access.
+finding|noun|یافته، نتیجهٔ پژوهش|a key finding|One key finding was that demand varied by age.|This finding challenges the original assumption.
+mechanism|noun|سازوکار، فرایند اثرگذاری|underlying mechanism|The underlying mechanism is still unclear.|The policy provides a mechanism for resolving disputes.
+convert|verb|تبدیل کردن|convert waste into energy|Some cities convert waste into energy.|The owners plan to convert the warehouse into flats.
+scenario|noun|وضعیت یا رخداد فرضی و محتمل|a likely scenario|In this scenario, demand could double by June.|The team considered a more optimistic scenario.
+thesis|noun|پایان‌نامهٔ دانشگاهی|write a thesis|She wrote her thesis on urban transport.|His doctoral thesis examines changes in rainfall.
+typical|adjective|معمول، نشان‌دهندهٔ ویژگی رایج|typical of|This layout is typical of older houses.|A typical journey takes about twenty minutes.
+recent|adjective|اخیر، مربوط به گذشتهٔ نزدیک|in recent years|In recent years, demand has increased.|A recent study reached a different conclusion.
+discuss|verb|دربارهٔ موضوعی بحث یا گفت‌وگو کردن|discuss an issue|The next section will discuss the main causes.|We met to discuss the results.
+individual|noun|فرد، یک شخص|each individual|Each individual completed a short survey.|The cost per individual fell slightly.
+target|noun|هدف تعیین‌شده|meet a target|The country failed to meet its recycling target.|The target for next year is slightly higher.
+challenge|noun|چالش، مسئلهٔ دشوار|face a challenge|The biggest challenge is finding affordable housing.|Many schools face a similar challenge.
+rate|noun|نرخ، میزان در واحد مشخص|employment rate|The employment rate rose by five percentage points.|The rate of growth slowed after June.
+figure|noun|رقم، مقدار عددی|the corresponding figure|The corresponding figure for France was lower.|By March, the figure had doubled.
+issue|noun|موضوع یا مسئلهٔ مورد بحث|a pressing issue|Housing remains a pressing issue in the capital.|The report examines this issue in detail.
+capital|noun|سرمایه، منابع مالی برای سرمایه‌گذاری|raise capital|Small firms often struggle to raise capital.|The project requires substantial capital.
+significance|noun|اهمیت، میزان اثرگذاری|practical significance|The practical significance of this change is unclear.|The finding has particular significance for teachers.
+bank|noun|بانک، مؤسسهٔ مالی|a bank account|I opened a bank account last week.|The bank offers loans to small businesses.
+address|verb|به موضوع یا مشکلی رسیدگی کردن|address a problem|The city needs to address traffic congestion.|These measures address the main causes of waste.
+increase|noun|افزایش، رشد|a sharp increase|There was a sharp increase in sales.|The largest increase occurred in July.
+decline|noun|کاهش، افت|a gradual decline|The graph shows a gradual decline in demand.|The decline continued until September.
+approach|noun|رویکرد، شیوهٔ پرداختن به یک مسئله|adopt an approach|Schools can adopt a more flexible approach.|This approach works well in small groups.
+demand|noun|تقاضا، میزان نیاز به کالا یا خدمت|demand for housing|Demand for housing rose sharply.|Higher prices may reduce demand.
+environment|noun|محیط زیست، محیط پیرامون|protect the environment|Public transport can help protect the environment.|Plastic waste damages the marine environment.
+economy|noun|اقتصاد، نظام تولید و توزیع کالا و خدمات|local economy|Tourism supports the local economy.|The economy grew more slowly than expected.
+evidence|noun|شواهد، مدارک|strong evidence|There is strong evidence that the policy works.|The available evidence does not support this claim.
+
+dog|noun|سگ|a pet dog|Our dog loves long walks.|Does your dog sleep indoors?
+fly|verb|پرواز کردن، با هواپیما رفتن|fly abroad|We fly home next week.|Some birds fly thousands of kilometres each year.
+pm|abbreviation|بعدازظهر یا شب، از ظهر تا پیش از نیمه‌شب|at 6 pm|The train leaves at 6 pm.|Is the office open after 5 pm?
+sentence|noun|جمله|a complete sentence|Write your answer in a complete sentence.|Can you use this word in a sentence?
+metro|noun|مترو، قطار شهری|take the metro|I take the metro to work.|The city plans to extend its metro network.
+barber|noun|آرایشگر مردانه، سلمانی|a local barber|My brother works as a barber.|The local barber opens at nine.
+hedge|noun|پرچین، ردیف بوته‌ها برای جداسازی فضا|a tall hedge|A tall hedge separates the gardens.|We planted a hedge along the path.
+phantom|noun|شبح، روح خیالی|a mysterious phantom|A mysterious phantom appears in the final scene.|The child mistook a shadow for a phantom.
+autopsy|noun|کالبدشکافی برای تعیین علت مرگ|perform an autopsy|A specialist performed an autopsy.|The autopsy revealed the cause of death.
+affinity|noun|علاقه یا احساس نزدیکی و پیوند|a natural affinity for|She has a natural affinity for languages.|Many readers feel an affinity with the narrator.
+run|verb|دویدن|run a marathon|I run in the park every morning.|Can you run a marathon?
+book|noun|کتاب|borrow a book|Can I borrow a book from the library?|This book explains how languages change.
+student|noun|دانش‌آموز یا دانشجو|a university student|My sister is a university student.|Each student received a timetable.
+woman|noun|زن|a young woman|A young woman showed us the way.|The woman in the blue coat is my teacher.
+girl|noun|دختر|a young girl|The girl is reading a book.|A young girl won the competition.
+library|noun|کتابخانه|public library|The public library closes at six.|I borrowed two books from the library.
+study|verb|درس خواندن، مطالعه کردن|study abroad|I study English every morning.|Many students want to study abroad.
+grade|noun|نمره، رتبهٔ تحصیلی|a high grade|She got a high grade in English.|The final grade includes a speaking test.
+pass|verb|قبول شدن در آزمون|pass an exam|Did you pass the driving test?|Students must pass both parts of the exam.
+drive|verb|رانندگی کردن|drive to work|I drive to work twice a week.|Can you drive in the snow?
+plate|noun|بشقاب|a dinner plate|Put the bread on a plate.|Could I have a clean plate?
+computer|noun|رایانه، کامپیوتر|a laptop computer|I use a computer for my research.|The computer is on the desk.
+practice|noun|تمرین، تکرار برای بهبود مهارت|regular practice|Speaking takes regular practice.|I need more practice with articles.
+reading|noun|خواندن، مطالعه|reading comprehension|Reading improves my vocabulary.|The test measures reading comprehension.
+writing|noun|نوشتن، نگارش|academic writing|I want to improve my writing.|Academic writing requires clear arguments.
+form|noun|فرم، برگهٔ اطلاعات|fill in a form|Please fill in this form.|You can submit the application form online.
+charge|verb|مبلغی را بابت کالا یا خدمت مطالبه کردن|charge a fee|Some museums charge a small fee.|How much do you charge for delivery?
+return|verb|برگشتن، بازگشتن|return home|When will you return home?|Many graduates return to their hometowns.
+like|verb|دوست داشتن، علاقه داشتن|like to read|I like to read before bed.|Do you like your new job?
+lead|verb|منجر شدن، راه بردن|lead to changes|Poor planning can lead to delays.|Where does this path lead?
+south|noun|جنوب|in the south|My grandparents live in the south.|The south of the country is warmer.
+north|noun|شمال|in the north|Most farms are in the north.|The north of the country is colder.
+club|noun|باشگاه، انجمن|join a club|I joined a chess club.|Does the school have a sports club?
+flight|noun|پرواز، سفر هوایی|book a flight|We booked a flight to Rome.|Was your flight on time?
+centre|noun|مرکز|city centre|We live near the city centre.|The new sports centre opens on Friday.
+plant|noun|گیاه|a flowering plant|This plant needs more light.|How often do you water the plant?
+apple|noun|سیب|a green apple|I ate an apple after lunch.|Would you like a green apple?
+cake|noun|کیک|bake a cake|We made a cake for her birthday.|Would you like a slice of cake?
+cream|noun|خامه|fresh cream|I like fresh cream with strawberries.|Do you take cream in your coffee?
+tea|noun|چای|a cup of tea|Would you like a cup of tea?|We drink tea after lunch.
+grey|adjective|خاکستری، طوسی|a grey sky|The sky was grey all day.|She wore a grey jacket.
+miss|verb|از دست دادن، نرسیدن به چیزی|miss the bus|Hurry or we will miss the bus.|I don't want to miss the first class.
+wake|verb|بیدار شدن یا بیدار کردن|wake up early|I wake up early on weekdays.|Please don't wake the baby.
+flat|noun|آپارتمان، واحد مسکونی|rent a flat|We rent a flat near the station.|How many rooms are in your flat?
+card|noun|کارت|a library card|Can I renew my library card online?|You need a library card to borrow books.
+cry|verb|گریه کردن|start to cry|The baby began to cry.|Why do onions make us cry?
+version|noun|نسخه، گونه‌ای از یک اثر|the latest version|I downloaded the latest version yesterday.|An English version is available online.
+activity|noun|فعالیت|physical activity|Walking is a popular form of physical activity.|Which activity did you enjoy most?
+enjoy|verb|لذت بردن از|enjoy reading|I enjoy reading short stories.|Did you enjoy the trip?
+join|verb|پیوستن، عضو شدن|join a team|I want to join the swimming club.|Can I join you for lunch?
+smith|noun|آهنگر، فلزکار|a skilled smith|A skilled smith made these tools.|The smith heated the metal before shaping it.
+schedule|noun|برنامهٔ زمانی|a busy schedule|I have a busy schedule this week.|The train arrived ahead of schedule.
+

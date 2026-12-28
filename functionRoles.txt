@@ -1,0 +1,18 @@
+all|pronoun|A1|همه، به جای نام اعضای گروه|All of the rooms are occupied.
+all|adverb|A2|کاملاً، به‌طور کامل|The children were all alone in the house.
+another|pronoun|A2|یکی دیگر، بدون تکرار اسم|I have finished this book. May I borrow another?
+last|pronoun|A2|آخرین مورد یا شخص|The last of the guests left at midnight.
+last|adverb|B1|آخرین بار|When did you last visit the museum?
+last|verb|B1|طول کشیدن، دوام آوردن|How long does the interview last?
+least|adverb|B1|کمتر از همه، پیش از صفت یا قید|This is the least expensive route.
+least|pronoun|B2|کمترین کاری که می‌توان انجام داد|It is the least I can do.
+less|pronoun|A2|مقدار کمتر، بدون تکرار اسم|We ordered less than we needed.
+less|adverb|A2|به میزان کمتر، پیش از صفت یا قید|The second method is less reliable.
+more|pronoun|A1|مقدار بیشتری، بدون تکرار اسم|We have enough rice. Please do not cook any more.
+more|adverb|B1|به میزان بیشتر، پیش از صفت یا قید|Could you speak more slowly?
+neither|pronoun|B2|هیچ‌یک از آن دو|Neither of the answers is correct.
+neither|conjunction|B2|نه این و نه آن، همراه با nor|The room has neither heating nor air conditioning.
+neither|adverb|B2|من هم نه، با جابه‌جایی فعل کمکی و فاعل|My sister cannot drive and neither can I.
+other|pronoun|A2|آن یکی، به جای اسم دوم|One key opens the gate and the other opens the front door.
+several|pronoun|A2|چند نفر یا چند مورد از یک گروه|Several of the volunteers spoke French.
+such|pronoun|A2|چنین چیزی، اشاره به وضعیت بیان‌شده|Such is the nature of scientific research.

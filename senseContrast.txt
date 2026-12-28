@@ -1,0 +1,40 @@
+working|verb|در حال کار کردن، صورت ing فعل work|She is working from home today.
+drunk|past participle|قسمت سوم drink به معنی نوشیدن|How much water have you drunk today?
+involved|verb|شامل چیزی بود، گذشتهٔ involve|The project involved interviewing thirty teachers.
+leading|verb|هدایت کردن، صورت ing فعل lead|Who is leading the discussion today?
+prepared|verb|آماده کرد، گذشتهٔ prepare|The committee prepared a report on food waste.
+concerned|verb|مربوط بود، گذشتهٔ concern|The second question concerned the cost of housing.
+depressed|verb|کاهش داد، گذشتهٔ depress|Weak demand depressed prices across the region.
+detailed|verb|با جزئیات شرح داد، گذشتهٔ detail|The report detailed the causes of the delay.
+limited|verb|محدود کرد، گذشتهٔ limit|The university limited attendance to fifty students.
+bound|past participle|قسمت سوم bind به معنی مقید کردن|Both parties are bound by the agreement.
+promising|verb|وعده دادن، صورت ing فعل promise|The company is promising to replace faulty equipment.
+shocking|verb|شگفت‌زده یا شوکه کردن، صورت ing فعل shock|The speaker kept shocking the audience with unexpected figures.
+corresponding|verb|مکاتبه کردن، صورت ing فعل correspond|She has been corresponding with researchers abroad.
+disturbing|verb|مزاحم شدن، صورت ing فعل disturb|I hope I am not disturbing your neighbours.
+marine|noun|تفنگدار دریایی|He served as a marine for six years.
+mature|verb|به بلوغ رسیدن، تکامل یافتن|Some species take years to mature.
+sole|noun|کف کفش یا کف پا|The sole of my left shoe needs replacing.
+associate|noun|همکار یا شریک کاری|She introduced me to a business associate.
+drag|noun|نیروی پسا، مقاومت هوا یا سیال|A streamlined design reduces drag.
+underground|adverb|زیر زمین، در زیر سطح زمین|The cables run underground for several kilometres.
+auxiliary|noun|فردی با نقش کمکی|She worked as a nursing auxiliary on the ward.
+bent|noun|استعداد یا گرایش طبیعی|He has a strong bent for mathematics.
+burning|noun|سوزاندن|The burning of fossil fuels releases carbon dioxide.
+cherished|verb|عزیز می‌داشت، گذشتهٔ cherish|He cherished every letter she sent.
+dated|verb|با کسی رابطهٔ عاطفی داشت، گذشتهٔ date|They dated for a year before getting engaged.
+demanding|verb|با اصرار خواستن، صورت ing فعل demand|Workers are demanding higher wages.
+devoted|verb|اختصاص داد، گذشتهٔ devote|She devoted two chapters to the survey results.
+elective|noun|درس اختیاری|Photography is a popular elective at our school.
+given|noun|امر مسلم یا مفروض|We took the availability of clean water as a given.
+growing|verb|پرورش دادن، صورت ing فعل grow|Farmers are growing wheat on the lower slopes.
+healing|noun|بهبود، التیام|The nurse monitored the healing of the wound.
+miniature|noun|نسخهٔ کوچک یا نقاشی ظریف و کوچک|The gallery owns an ornate miniature of the queen.
+oval|noun|بیضی|Draw an oval around the correct answer.
+possessive|noun|صورت ملکی واژه در دستور زبان|The possessive of children is children’s.
+serial|noun|داستان یا برنامهٔ دنباله‌دار|My grandmother followed a weekly television serial.
+sour|verb|تیره یا خراب کردن رابطه|The dispute could sour relations between the two countries.
+spiral|noun|مارپیچ، منحنی دور یک مرکز|The path forms a spiral around the hill.
+stern|noun|قسمت عقب کشتی یا قایق|We watched the shore from the stern of the boat.
+swollen|verb|ورم کرده بود، اسم مفعول swell|By evening, his ankle had swollen to twice its usual size.
+upright|noun|پایه یا تیر عمودی|The ball struck the left upright and bounced away.

@@ -1,0 +1,33 @@
+170|extended family|خانوادهٔ گسترده|My extended family includes six cousins who live abroad.
+170|sibling rivalry|رقابت بین خواهر و برادرها|Sharing a room sometimes made sibling rivalry worse.
+170|striking resemblance|شباهت چشمگیر|The two maps bear a striking resemblance to each other.
+170|family gathering|دورهمی خانوادگی|We organised a family gathering to celebrate her return.
+171|make a living|امرار معاش کردن|Many coastal residents make a living from fishing.
+171|meet a need|نیازی را برآورده کردن|Even a small library can meet a need in a rural area.
+171|make a decision|تصمیم گرفتن|The committee needs more evidence before it can make a decision.
+171|put pressure on|به کسی یا چیزی فشار آوردن|Rising rents put pressure on household budgets.
+172|lose track of time|متوجه گذر زمان نشدن|I often lose track of time when I am painting.
+172|ecological balance|تعادل زیست‌محیطی|A sudden drop in rainfall can upset the ecological balance.
+172|save time|در وقت صرفه‌جویی کردن|A direct rail link could save time for commuters.
+172|human nature|سرشت انسان|The novel explores a darker side of human nature.
+173|wireless connection|اتصال بی‌سیم|A stable wireless connection is essential for remote classes.
+173|joint venture|سرمایه‌گذاری یا فعالیت مشترک|The laboratory began as a joint venture between two universities.
+173|find a solution|راه‌حلی پیدا کردن|Local leaders met to find a solution to water shortages.
+173|overcome a difficulty|بر یک مشکل غلبه کردن|Describe a time when you had to overcome a difficulty at work.
+174|resolve an issue|مسئله‌ای را حل کردن|A short conversation can sometimes resolve an issue more quickly than an email.
+174|climate change|تغییر اقلیم|Farmers are adapting their planting schedules to climate change.
+174|greenhouse gases|گازهای گلخانه‌ای|The chart compares emissions of greenhouse gases across five industries.
+174|job satisfaction|رضایت شغلی|Flexible hours can improve job satisfaction among parents.
+175|accept the consequences|پیامدها را پذیرفتن|Companies must accept the consequences of poor planning.
+175|impose a fine|جریمه تعیین کردن|The council can impose a fine for illegal dumping.
+175|pass a law|قانونی تصویب کردن|Parliament may pass a law to protect historic buildings.
+175|solve a crime|جرمی را کشف کردن|A single photograph helped detectives solve a crime.
+OxfordElement|a loaf of bread|یک قرص نان|We bought a loaf of bread and some cheese for the journey.
+OxfordElement|a piece of fruit|یک عدد میوه|I usually pack a piece of fruit in my lunch bag.
+OxfordElement|a glass of water|یک لیوان آب|Could I have a glass of water with my meal?
+OxfordInterm|flow into|به جایی ریختن یا جاری شدن|Two small rivers flow into the lake near the village.
+OxfordInterm|a steep slope|شیب تند|The path follows a steep slope above the waterfall.
+OxfordInterm|a narrow valley|دره‌ای باریک|The railway passes through a narrow valley before reaching the coast.
+OxfordAdvan|in two minds|مردد بین دو انتخاب|I was in two minds about accepting the job abroad.
+OxfordAdvan|have second thoughts|دوباره به درستی تصمیم خود شک کردن|People often have second thoughts before making a major purchase.
+OxfordAdvan|the last thing on my mind|آخرین چیزی که به آن فکر می‌کنم|With a deadline tomorrow, a holiday is the last thing on my mind.

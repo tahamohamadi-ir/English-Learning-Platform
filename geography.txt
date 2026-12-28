@@ -1,0 +1,65 @@
+Australia|استرالیا|in Australia|The researchers interviewed students in Australia.|Has she ever worked in Australia?
+India|هند|across India|The project connects libraries across India.|The team in India will publish its findings in May.
+Africa|آفریقا، قاره|southern Africa|We compared rainfall patterns in southern Africa.|Several universities in Africa took part in the study.
+Germany|آلمان|from Germany|The new equipment arrived from Germany.|How long have you lived in Germany?
+Japan|ژاپن|in Japan|My sister studied architecture in Japan.|We received a reply from Japan yesterday.
+Mexico|مکزیک|northern Mexico|The survey covered farms in northern Mexico.|The group travelled to Mexico by bus.
+Britain|بریتانیا|across Britain|Volunteers across Britain recorded bird sightings.|How did the industry develop in Britain?
+Scotland|اسکاتلند|in Scotland|We rented a cottage in Scotland.|The exhibition will travel to Scotland in July.
+Boston|بوستون، شهری در آمریکا|to Boston|Our flight to Boston was delayed.|Did you attend the conference in Boston?
+Ireland|ایرلند|in Ireland|The company opened a branch in Ireland.|A colleague from Ireland suggested a different method.
+Italy|ایتالیا|northern Italy|My grandparents grew up in northern Italy.|She spent a year studying art in Italy.
+Korea|کره، منطقهٔ جغرافیایی|the history of Korea|The course explores the history of Korea.|Our tutor recommended a book about Korea.
+Iran|ایران|in Iran|The study examined water use in Iran.|Which part of Iran did the researchers visit?
+Spain|اسپانیا|southern Spain|The field trip took place in southern Spain.|My first visit to Spain lasted two weeks.
+Pakistan|پاکستان|in Pakistan|The team interviewed teachers in Pakistan.|A student from Pakistan presented the results.
+Toronto|تورنتو، شهری در کانادا|downtown Toronto|The gallery is in downtown Toronto.|Is there a direct flight to Toronto?
+Colorado|کلرادو، ایالتی در آمریکا|in Colorado|The research station is in Colorado.|Our route took us through Colorado.
+Egypt|مصر|ancient Egypt|The museum has a collection of tools from ancient Egypt.|She conducted her fieldwork in Egypt.
+Iraq|عراق|in Iraq|The archaeologists worked at several sites in Iraq.|The exhibition includes pottery from Iraq.
+Liverpool|لیورپول، شهری در انگلستان|to Liverpool|The last train to Liverpool leaves at nine.|Our instructor grew up in Liverpool.
+Dallas|دالاس، شهری در آمریکا|in Dallas|The company held its annual meeting in Dallas.|We changed planes in Dallas.
+Moscow|مسکو، پایتخت روسیه|central Moscow|The photograph shows a street in central Moscow.|The next chapter describes life in Moscow.
+Sweden|سوئد|in Sweden|The pilot programme began in Sweden.|The article compares schools in Sweden and Norway.
+Syria|سوریه|from Syria|The archive contains photographs from Syria.|The lecturer discussed the history of Syria.
+Atlantic|اقیانوس اطلس|across the Atlantic|The ship carried passengers across the Atlantic.|How long did it take to cross the Atlantic?
+Seattle|سیاتل، شهری در آمریکا|near Seattle|The factory is located near Seattle.|We met at a workshop in Seattle.
+Melbourne|ملبورن، شهری در استرالیا|in Melbourne|The survey focused on housing in Melbourne.|She moved to Melbourne to study law.
+Rio|ریو، نام کوتاه ریو دو ژانیرو|in Rio|We spent three days in Rio before travelling inland.|The flight from Rio arrived early.
+Nigeria|نیجریه|in Nigeria|The study looked at mobile banking in Nigeria.|Our guest speaker came from Nigeria.
+Kentucky|کنتاکی، ایالتی در آمریکا|in Kentucky|The interviews took place in Kentucky.|The students drove through Kentucky in April.
+Oregon|اورگن، ایالتی در آمریکا|in Oregon|The team monitored forest growth in Oregon.|We visited a small town on the coast of Oregon.
+Tokyo|توکیو، پایتخت ژاپن|central Tokyo|The new office is in central Tokyo.|How much time did you spend in Tokyo?
+Missouri|میزوری، ایالتی در آمریکا|in Missouri|The project began at a university in Missouri.|They collected soil samples across Missouri.
+Indonesia|اندونزی|in Indonesia|We studied coastal communities in Indonesia.|The report includes data from Indonesia.
+Poland|لهستان|in Poland|The firm opened two factories in Poland.|Did the group travel to Poland by train?
+Switzerland|سوئیس|in Switzerland|The conference was held in Switzerland.|We travelled through Switzerland on our way to Italy.
+Baltimore|بالتیمور، شهری در آمریکا|in Baltimore|The researchers surveyed commuters in Baltimore.|The ship sailed from Baltimore in June.
+Thailand|تایلند|northern Thailand|They visited a village in northern Thailand.|She returned to Thailand after graduation.
+Ontario|انتاریو، استانی در کانادا|in Ontario|The study covered ten schools in Ontario.|The new policy applies across Ontario.
+Alaska|آلاسکا، ایالتی در آمریکا|in Alaska|The team measured changes in ice cover in Alaska.|Our flight to Alaska took six hours.
+Glasgow|گلاسگو، شهری در اسکاتلند|in Glasgow|I attended a seminar in Glasgow.|The bus from Glasgow was nearly full.
+Louisiana|لوئیزیانا، ایالتی در آمریکا|in Louisiana|The researchers mapped wetlands in Louisiana.|Several families moved to Louisiana last year.
+Portland|پورتلند، نام چند شهر در آمریکا|in Portland|The survey began in Portland, Oregon.|Our train to Portland was cancelled.
+Norway|نروژ|in Norway|The graph shows electricity use in Norway.|We travelled along the coast of Norway.
+Cuba|کوبا|in Cuba|The documentary follows three musicians in Cuba.|The exhibition features posters from Cuba.
+Arabia|شبه‌جزیرهٔ عربستان|southern Arabia|The study traces trade routes through southern Arabia.|The map shows the coastline of Arabia.
+Richmond|ریچموند، نام شهری در ویرجینیا|in Richmond|The meeting took place in Richmond, Virginia.|The train to Richmond was running late.
+Portugal|پرتغال|in Portugal|The study examined tourism in Portugal.|She returned from Portugal last week.
+Milan|میلان، شهری در ایتالیا|in Milan|The design exhibition opened in Milan.|We took the train from Milan to Rome.
+USSR|اتحاد جماهیر شوروی سابق|the USSR|The map shows the borders of the USSR in 1980.|The lecture focused on the final years of the USSR.
+Iceland|ایسلند|in Iceland|The students studied geothermal energy in Iceland.|Our flight to Iceland left at noon.
+Antarctica|جنوبگان، قارهٔ قطب جنوب|in Antarctica|The research team spent a summer in Antarctica.|What equipment did they take to Antarctica?
+Niger|نیجر، کشور|in Niger|The study examined farming practices in Niger.|The report includes figures from Niger.
+USA|ایالات متحدهٔ آمریکا|the USA|The survey covered six cities in the USA.|The equipment was shipped from the USA.
+Wales|ولز|in Wales|The survey included rural schools in Wales.|The train crosses the border between England and Wales.
+Singapore|سنگاپور|in Singapore|We changed planes in Singapore.|The delegation travelled to Singapore in March.
+Ukraine|اوکراین|in Ukraine|The study examined wheat production in Ukraine.|The team analysed figures from Ukraine.
+Malaysia|مالزی|in Malaysia|The students studied biodiversity in Malaysia.|Have you ever been to Malaysia?
+Kenya|کنیا|in Kenya|The researchers interviewed farmers in Kenya.|The project received support from universities in Kenya.
+Maryland|مریلند، ایالتی در آمریکا|in Maryland|The laboratory is based in Maryland.|The project expanded to Maryland last year.
+Belgium|بلژیک|in Belgium|The company has two offices in Belgium.|Our train passed through Belgium.
+Connecticut|کنتیکت، ایالتی در آمریکا|in Connecticut|The archive is housed in a library in Connecticut.|The team visited three towns in Connecticut.
+Denmark|دانمارک|in Denmark|The article examines cycling habits in Denmark.|Our colleagues from Denmark joined us online.
+Taiwan|تایوان|in Taiwan|The study surveyed commuters in Taiwan.|The research team flew to Taiwan in July.
+Arctic|منطقهٔ قطب شمال|the Arctic|The scientists monitored sea ice in the Arctic.|What changes have researchers observed in the Arctic?

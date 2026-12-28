@@ -1,0 +1,215 @@
+men|noun|مردان، جمعِ man|young men|Three men were waiting outside the station.|The survey included both men and women.
+mum|noun|مامان، مادر در گفتار بریتانیایی|my mum|My mum works at a local school.|I called my mum after the exam.
+blank|adjective|خالی، بدون نوشته|a blank page|Leave the last page blank.|Can I have a blank sheet of paper?
+above|preposition|بالای، بالاتر از|above average|The clock is above the door.|Temperatures remained above average in May.
+behind|preposition|پشت، در عقبِ|behind the house|The garden is behind the house.|Who is sitting behind you?
+down|adverb|به سمت پایین|go down|Please sit down for a moment.|The price of milk went down again.
+must|modal verb|باید، برای ضرورت یا الزام|must be completed|You must show your ticket at the gate.|All sections must be completed in English.
+off|adverb|خاموش، در حالت غیرفعال|switch off|Please switch off the lights.|Is the heating off?
+out|adverb|بیرون، به خارج|go out|We usually go out on Fridays.|She walked out of the building.
+over|preposition|بالای، از فرازِ|over the bridge|A plane flew over the city.|We walked over the bridge together.
+no|determiner|هیچ، برای بیان نبودن چیزی|no reason|There is no reason to worry.|We have no classes on Friday.
+nothing|pronoun|هیچ چیز|nothing else|There is nothing in the box.|I have nothing else to add.
+someone|pronoun|کسی، یک نفر|someone else|Someone left a coat on the chair.|Can someone else answer the question?
+nobody|pronoun|هیچ‌کس|nobody knows|Nobody knows the answer yet.|There was nobody at the desk.
+license|noun|مجوز رسمی، املای آمریکایی واژهٔ licence|a driving license|You need a license to drive here.|Her teaching license expires in June.
+any|determiner|هیچ یا مقداری، بسته به جمله|any questions|Do you have any questions?|There isn't any water left.
+both|determiner|هر دو|both sides|Both students passed the exam.|The report considers both sides of the argument.
+each|determiner|هر یک از اعضای یک گروه|each student|Each student has a different timetable.|We tested each sample twice.
+many|determiner|بسیاری از، تعداد زیاد|many people|Many people cycle to work.|How many books did you borrow?
+other|adjective|دیگر، متفاوت از مورد قبلی|other countries|We compared the results with those of other countries.|Do you have any other ideas?
+would|modal verb|برای درخواست مؤدبانه یا نتیجهٔ فرضی|would like|Would you like some tea?|I would travel more if I had time.
+might|modal verb|ممکن است، برای بیان احتمال|might be|The train might be late.|Higher rents might affect local shops.
+cannot|modal verb|نمی‌تواند، صورت منفی can|cannot afford|Many families cannot afford a car.|I cannot hear you clearly.
+london|proper noun|لندن، پایتخت بریتانیا|central London|We took the train to London.|Housing costs are high in central London.
+france|proper noun|فرانسه|southern France|The conference took place in France.|My cousins live in southern France.
+china|proper noun|چین|northern China|The researchers collected data in northern China.|The chart compares exports from China and Japan.
+chinese|adjective|چینی، مربوط به چین|Chinese culture|She is interested in Chinese history.|The course introduces students to Chinese culture.
+russia|proper noun|روسیه|western Russia|Moscow is in western Russia.|The map shows several rivers in Russia.
+uk|proper noun|بریتانیا، پادشاهی متحد|the UK|My sister studies in the UK.|The chart shows changes in UK rail fares.
+felt|verb|احساس کرد، گذشته و قسمت سوم feel|felt tired|I felt tired after the exam.|Have you ever felt nervous before a speech?
+fell|verb|افتاد، کاهش یافت، گذشتهٔ fall|fell sharply|The temperature fell sharply overnight.|He fell off his bicycle yesterday.
+wet|adjective|خیس، مرطوب|wet clothes|Leave your wet shoes by the door.|The roads are still wet.
+impress|verb|تأثیر خوبی بر کسی گذاشتن|impress the audience|The speakers hoped to impress the audience.|Did the design impress you?
+freeze|verb|یخ زدن یا منجمد کردن|freeze food|Water can freeze overnight in winter.|Can I freeze the remaining soup?
+swallow|verb|بلعیدن، قورت دادن|swallow food|Chew your food before you swallow it.|It was difficult to swallow the large tablet.
+boil|verb|جوشیدن یا جوشاندن|boil water|Please boil some water for tea.|The soup began to boil.
+overweight|adjective|دارای اضافه‌وزن|slightly overweight|The survey included adults who were slightly overweight.|The suitcase was overweight at check-in.
+roundabout|noun|میدان در مسیر عبور خودروها|at the roundabout|Take the second exit at the roundabout.|A new roundabout replaced the traffic lights.
+except|preposition|به‌جز، به‌استثنای|except for|The library opens every day except Sunday.|The room was empty except for a desk.
+married|adjective|متأهل، ازدواج‌کرده|a married couple|They have been married for six years.|A married couple moved into the flat.
+having|verb|صورت ing فعل have، مانند خوردن یا برگزار کردن|having lunch|We are having lunch at the moment.|They are having a meeting upstairs.
+enough|determiner|به‌اندازهٔ کافی|enough time|Do we have enough time to walk there?|The school has enough space for another class.
+few|determiner|تعداد کم، اندک|very few people|Very few people attended the meeting.|Few students chose the evening course.
+john|proper noun|جان، نام کوچک مردانه|John and his friends|John is studying history at university.|I sent John a copy of the report.
+table|noun|میز، همچنین جدول اطلاعات|a dining table|The keys are on the table.|The table compares spending in three cities.
+
+none|pronoun|هیچ‌یک، هیچ‌کدام|none of them|None of the trains arrived on time.|I checked the answers, but none of them was correct.
+paris|proper noun|پاریس، پایتخت فرانسه|central Paris|My cousin lives in Paris.|We took a train from Paris to Lyon.
+somebody|pronoun|یک نفر، کسی|somebody else|Somebody left a bag on the bus.|Could somebody open the window?
+somewhere|adverb|جایی، در مکانی نامشخص|somewhere quiet|We need somewhere quiet to study.|I left my glasses somewhere in the kitchen.
+nowhere|adverb|هیچ‌جا|nowhere near|There was nowhere to sit.|The result was nowhere near our target.
+tire|noun|لاستیک چرخ، املای آمریکایی tyre|a flat tire|We stopped to change a flat tire.|The mechanic checked the tire pressure.
+tech|noun|فناوری، شکل کوتاه و غیررسمی technology|a tech company|My brother works for a tech company.|The city has attracted several tech firms.
+closer|adjective|نزدیک‌تر، شکل مقایسه‌ای close|a closer look|The new office is closer to home.|A closer look at the data reveals a different trend.
+excite|verb|به هیجان آوردن|excite interest|The discovery is likely to excite interest among researchers.|Does the prospect of living abroad excite you?
+frank|adjective|صریح، رک|a frank discussion|We had a frank discussion about costs.|To be frank, I expected better results.
+steep|adjective|پرشیب، یا شدید دربارهٔ تغییر|a steep rise|There was a steep rise in prices.|The path was too steep for bicycles.
+england|proper noun|انگلستان، بخشی از بریتانیا|northern England|Manchester is in northern England.|We travelled across England by train.
+constant|adjective|ثابت، بدون تغییر|a constant rate|The temperature remained constant throughout the test.|Water entered the tank at a constant rate.
+employ|verb|استخدام کردن، به کار گرفتن|employ staff|The two factories employ nearly a thousand people.|Researchers often employ several methods.
+grab|verb|سریع گرفتن یا برداشتن|grab a seat|Let's grab a seat near the window.|I had just enough time to grab my coat.
+challenging|adjective|دشوار و نیازمند تلاش|a challenging task|The course was challenging but rewarding.|Writing a clear overview can be a challenging task.
+confusing|adjective|گیج‌کننده|confusing instructions|The instructions were confusing at first.|I found the new timetable confusing.
+
+persist|verb|ادامه دادن با وجود دشواری، ادامه داشتن|persist in doing something|Why do some companies persist in using outdated equipment?|These differences may persist for several years.
+breathless|adjective|نفس‌بریده، به نفس‌نفس افتاده|feel breathless|I felt breathless after climbing the stairs.|The steep climb left us breathless.
+longevity|noun|طول عمر، دوام طولانی|increased longevity|Better living conditions have contributed to increased longevity.|The study examined the link between diet and longevity.
+trail|noun|مسیر پیاده‌روی، راه باریک در طبیعت|a hiking trail|A narrow trail leads to the lake.|The hiking trail is closed in winter.
+aerial|adjective|هوایی، از بالای زمین|an aerial view|The photograph shows an aerial view of the island.|Researchers used aerial images to map the forest.
+permanent|adjective|دائمی، ماندگار|a permanent job|She found a permanent job in Bristol.|The closure may have a permanent effect on the community.
+playable|adjective|قابل بازی یا قابل استفاده برای بازی|a playable pitch|The pitch was still playable after the rain.|The game is playable on most phones.
+sympathetic|adjective|همدل، دلسوز و همراه|a sympathetic listener|My tutor was sympathetic when I explained the problem.|A sympathetic listener can make a real difference.
+profitable|adjective|سودآور|a profitable business|The company became profitable in its third year.|Can farming remain profitable in this region?
+psychologically|adverb|از لحاظ روانی|psychologically demanding|The work can be psychologically demanding.|Long periods of isolation affected the participants psychologically.
+compelling|adjective|قانع‌کننده، بسیار متقاعدکننده|compelling evidence|The report presents compelling evidence of a decline.|She made a compelling case for change.
+opposite|adjective|مقابل، روبه‌رو یا مخالف|the opposite direction|The bus was heading in the opposite direction.|The library is on the opposite side of the road.
+seeker|noun|جوینده، فرد در جست‌وجوی چیزی|a job seeker|Each job seeker can book an interview.|The scheme offers training to job seekers.
+provision|noun|فراهم کردن، تأمین|the provision of services|The plan focuses on the provision of affordable housing.|The provision of clean water is a priority.
+confer|verb|مشورت کردن|confer with colleagues|I need to confer with my colleagues before I reply.|The judges will confer after the final performance.
+kale|noun|کلم برگ، نوعی سبزی برگ‌دار|fresh kale|We added fresh kale to the soup.|Kale grows well in cool weather.
+gallery|noun|نگارخانه، محل نمایش آثار هنری|an art gallery|The art gallery opens at ten.|Several local artists exhibit their work at the gallery.
+hardware|noun|سخت‌افزار، بخش‌های فیزیکی رایانه|computer hardware|The school needs new computer hardware.|The update works with older hardware.
+unfriendly|adjective|غیردوستانه، سرد در برخورد|an unfriendly response|The receptionist seemed unfriendly at first.|We did not expect such an unfriendly response.
+automatically|adverb|به‌طور خودکار|update automatically|The doors open automatically.|The app automatically saves your answers.
+antique|noun|شیء عتیقه|a valuable antique|The clock is a valuable antique.|A dealer examined the antique before the sale.
+animal|noun|حیوان، جانور|a wild animal|We saw a wild animal near the river.|The animal returned to the forest.
+element|noun|عنصر، جزء تشکیل‌دهنده|a key element|Trust is a key element of teamwork.|The final element of the plan concerns funding.
+philosophy|noun|فلسفه، مطالعهٔ پرسش‌های بنیادی دربارهٔ هستی و شناخت|study philosophy|She decided to study philosophy at university.|The course explores the philosophy of science.
+half|noun|نصف، نیمی از یک کل|more than half|More than half of the students travelled by bus.|The first half of the year was unusually dry.
+ending|noun|پایان، بخش پایانی|a happy ending|The story has a happy ending.|Did you expect that ending?
+asia|proper noun|آسیا|across Asia|The survey covered six countries in Asia.|These plants are common in parts of Asia.
+arizona|proper noun|آریزونا، ایالتی در آمریکا|southern Arizona|We visited Arizona in May.|The study focused on water use in southern Arizona.
+sonnet|noun|غزل‌واره، شعری چهارده‌سطری|write a sonnet|The students discussed a sonnet in class.|She wrote a sonnet about the changing seasons.
+bohemian|adjective|دارای سبک زندگی آزاد و نامتعارف، به‌ویژه در هنر|a bohemian lifestyle|The artist led a bohemian lifestyle.|The neighbourhood is known for its bohemian atmosphere.
+rap|noun|رپ، سبکی از موسیقی با بیان موزون کلمات|rap music|My brother listens to rap music.|The class discussed the history of rap.
+plastic|noun|پلاستیک، ماده‌ای شکل‌پذیر و مصنوعی|recycled plastic|The seats are made from recycled plastic.|The factory produces less plastic than before.
+sunshine|noun|نور آفتاب، تابش خورشید|hours of sunshine|The island gets eight hours of sunshine a day.|We sat outside in the sunshine.
+religion|noun|دین، مذهب|freedom of religion|The course examines the role of religion in society.|The law protects freedom of religion.
+middle|noun|وسط، بخش میانی|in the middle of|There is a table in the middle of the room.|Sales peaked in the middle of July.
+first|adjective|اول، نخستین|the first time|This is my first visit to London.|The first train leaves at six.
+further|adjective|بیشتر، اضافی|further research|Further research is needed to explain the gap.|Please contact the office for further information.
+clear|adjective|واضح، روشن|a clear explanation|The instructions were clear and concise.|The chart shows a clear difference between the groups.
+original|adjective|اصلی، اولیه|the original plan|The original plan included a garden.|Please keep the original receipt.
+range|noun|دامنه، طیف|a wide range of|The college offers a wide range of courses.|The age range of the participants was 18 to 35.
+entire|adjective|تمام، کل|the entire population|The survey covered the entire population of the island.|I spent the entire afternoon reading.
+foot|noun|پا، از مچ به پایین|on foot|I usually go to school on foot.|My left foot hurts after the walk.
+condition|noun|وضعیت، حالت|in good condition|The building is still in good condition.|The report describes the condition of local roads.
+unit|noun|واحد، بخش مشخصی از یک مجموعه|a unit of measurement|The metre is a unit of length.|Each unit includes a short listening task.
+scale|noun|مقیاس، درجه‌بندی|on a scale of|Participants rated the service on a scale of one to ten.|The map uses a different scale.
+ill|adjective|بیمار، ناخوش|feel ill|He felt ill after the journey.|Two students were too ill to attend.
+golden|adjective|طلایی، به رنگ طلا|golden brown|Bake the bread until it turns golden brown.|The evening sun gave the clouds a golden colour.
+conflict|noun|تعارض، اختلاف یا درگیری|a conflict of interest|The appointment created a conflict of interest.|The two sides resolved the conflict through discussion.
+dramatic|adjective|چشمگیر، بسیار محسوس|a dramatic increase|The graph shows a dramatic increase in demand.|The decline was less dramatic in rural areas.
+rapid|adjective|سریع، پرشتاب|rapid growth|The city experienced rapid growth in the 1990s.|Rapid changes in technology can affect employment.
+alert|adjective|هوشیار، مراقب|stay alert|Drivers must stay alert on narrow roads.|The team remained alert to possible changes.
+eligible|adjective|واجد شرایط|eligible for funding|All full-time students are eligible for funding.|Are you eligible to apply for this course?
+gravity|noun|جاذبه، گرانش|the force of gravity|Gravity pulls objects towards the Earth.|The force of gravity is weaker on the Moon.
+structural|adjective|ساختاری، مربوط به ساختار|structural changes|The economy underwent major structural changes.|The bridge needs structural repairs.
+hurry|noun|عجله، شتاب|in a hurry|I left my keys at home because I was in a hurry.|There is no hurry to decide.
+colony|noun|مستعمره، سرزمینی تحت حاکمیت کشوری دیگر|a former colony|The island was once a British colony.|The former colony became independent in 1965.
+minimal|adjective|بسیار کم، ناچیز|minimal impact|The change had minimal impact on sales.|The equipment requires minimal maintenance.
+jurisdiction|noun|صلاحیت قانونی، حوزهٔ اختیار قضایی|outside the jurisdiction of|The dispute falls outside the jurisdiction of this court.|The agency has no jurisdiction over private land.
+indoor|adjective|سرپوشیده، در فضای بسته|indoor activities|The school offers indoor activities on rainy days.|The new centre has an indoor pool.
+intermediate|adjective|میانی، متوسط|an intermediate level|The course is designed for intermediate learners.|The process includes an intermediate stage.
+threshold|noun|آستانه، حدی که با گذر از آن تغییری رخ می‌دهد|the income threshold|The government raised the income threshold for this benefit.|Demand fell below the required threshold.
+acoustic|adjective|مربوط به صدا و ویژگی‌های صوتی|acoustic properties|The acoustic properties of the hall affect speech clarity.|The engineers tested the acoustic panels.
+midst|noun|میان، در میانهٔ چیزی|in the midst of|We arrived in the midst of a storm.|The company is in the midst of a major reorganisation.
+instinct|noun|غریزه، واکنش طبیعی|a natural instinct|The birds have a natural instinct to migrate.|My first instinct was to ask for help.
+baseline|noun|خط مبنا، مقدار پایه برای مقایسه|establish a baseline|We measured demand in January to establish a baseline.|The final figures were compared with the baseline.
+outreach|noun|فعالیت برای ارتباط و خدمات‌رسانی به گروه‌های جامعه|community outreach|The library runs a community outreach programme.|The university increased spending on outreach.
+garment|noun|یک تکه لباس، پوشاک|a cotton garment|Each garment has a label with washing instructions.|The factory produces cotton garments.
+impatient|adjective|بی‌صبر، کم‌حوصله|grow impatient|The passengers grew impatient as the delay continued.|Try not to be impatient with new learners.
+indispensable|adjective|ضروری، اجتناب‌ناپذیر و بی‌جایگزین|an indispensable tool|The dictionary is an indispensable tool for translators.|Clean water is indispensable to human health.
+precedence|noun|تقدم، اولویت|take precedence over|Safety must take precedence over speed.|Urgent cases take precedence in this clinic.
+hand in|expression|تحویل دادن تکلیف یا مدرک|hand in an assignment|Please hand in your homework tomorrow.|Students must hand in their reports by Friday.
+christmas|noun|کریسمس، جشن میلاد مسیح|Christmas Day|We spent Christmas with my grandparents.|The library closes on Christmas Day.
+avoid|verb|اجتناب کردن از، پرهیز کردن از|avoid doing something|I avoid driving during rush hour.|To avoid delays, please submit your application early.
+division|noun|تقسیم، جداسازی|division of labour|The division of labour changed as the company grew.|We agreed on a fair division of the work.
+strategy|noun|راهبرد، برنامه‌ای برای رسیدن به هدف|develop a strategy|The city needs a strategy for reducing waste.|Our marketing strategy focuses on small businesses.
+web|noun|وب، شبکهٔ جهانی صفحات اینترنتی|a web page|The library has updated its web page.|You can search the web for more information.
+wine|noun|شراب، نوشیدنی الکلی تهیه‌شده از انگور|red wine|The region is famous for its red wine.|The recipe calls for a little white wine.
+border|noun|مرز، خط جداکنندهٔ دو منطقه|cross the border|We crossed the border by train.|The town lies near the border with France.
+enemy|noun|دشمن، حریف متخاصم|a common enemy|The two groups had a common enemy.|The story follows a soldier behind enemy lines.
+lunch|noun|ناهار، وعدهٔ غذایی میانهٔ روز|have lunch|We usually have lunch at noon.|Did you bring your lunch today?
+crisis|noun|بحران، وضعیت بسیار دشوار|a housing crisis|The city is facing a housing crisis.|The financial crisis affected many small businesses.
+academy|noun|آکادمی، آموزشگاه تخصصی|a music academy|She studied at a music academy.|The academy offers courses in design.
+excuse|noun|بهانه، عذر|a reasonable excuse|He gave a different excuse each time.|Is there a reasonable excuse for the delay?
+turkey|noun|بوقلمون یا گوشت آن|roast turkey|We had roast turkey for dinner.|A turkey was walking across the farmyard.
+battery|noun|باتری، منبع ذخیرهٔ انرژی الکتریکی|charge a battery|My phone battery is almost empty.|How long does it take to charge the battery?
+breath|noun|نفس، هوای دم یا بازدم|take a deep breath|Take a deep breath before you begin.|I stopped to catch my breath.
+defence|noun|دفاع، محافظت در برابر خطر یا حمله|a line of defence|The wall provided a defence against flooding.|Trees are a natural line of defence against erosion.
+technique|noun|فن، روش انجام یک کار|a useful technique|This technique helps me remember new words.|The team developed a new technique for measuring rainfall.
+bath|noun|حمام کردن در وان، وان حمام|have a bath|I usually have a bath before bed.|The hotel room has a bath and a shower.
+islam|noun|اسلام، دین مسلمانان|the history of Islam|The course covers the history of Islam.|Islam is one of the religions discussed in the book.
+kit|noun|مجموعهٔ وسایل لازم برای کاری مشخص|a first aid kit|We keep a first aid kit in the car.|The repair kit includes a small screwdriver.
+cricket|noun|کریکت، ورزش تیمی با چوب و توپ|play cricket|They play cricket in the park.|The cricket match was delayed by rain.
+participation|noun|مشارکت، شرکت در یک فعالیت|active participation|The course encourages active participation.|Participation in the survey was voluntary.
+bang|noun|صدای بلند و ناگهانی|a loud bang|We heard a loud bang outside.|The door shut with a bang.
+jacket|noun|کت، کاپشن یا لباس رویی کوتاه|a warm jacket|Take a warm jacket with you.|I left my jacket on the train.
+virtual|adjective|مجازی، برقرارشده از طریق رایانه|a virtual meeting|We held a virtual meeting on Friday.|The website offers a virtual tour of the museum.
+classical|adjective|کلاسیک، مرتبط با سنت‌های هنری یا دوران باستان|classical music|My neighbour teaches classical music.|The building has elements of classical architecture.
+syndrome|noun|نشانگان، مجموعه‌ای از علائم مرتبط|a rare syndrome|The researchers studied a rare syndrome.|The symptoms of the syndrome vary from person to person.
+biology|noun|زیست‌شناسی، علم مطالعهٔ زندگی و جانداران|study biology|She plans to study biology at university.|Our biology class visited a nature reserve.
+bronze|noun|برنز، آلیاژی از مس و معمولاً قلع|a bronze medal|Our team won a bronze medal.|The statue is made of bronze.
+ion|noun|یون، اتم یا مولکول دارای بار الکتریکی|a positive ion|A positive ion has more protons than electrons.|The diagram shows a sodium ion.
+disc|noun|دیسک، جسم تخت و گرد|a metal disc|The device contains a small metal disc.|The disc rotates at a constant speed.
+visa|noun|روادید، ویزا|apply for a visa|You can apply for a visa online.|My student visa expires in June.
+appreciation|noun|قدردانی، سپاسگزاری|show appreciation|We wrote a letter to show our appreciation.|The director expressed appreciation for the volunteers' work.
+defender|noun|مدافع، کسی که از فرد یا چیزی دفاع می‌کند|a strong defender of|She is a strong defender of public education.|The defender blocked the shot.
+blessing|noun|نعمت، اتفاقی خوشایند یا سودمند|a blessing in disguise|The change turned out to be a blessing in disguise.|Reliable public transport is a blessing for commuters.
+tablet|noun|تبلت، رایانهٔ قابل حمل با صفحهٔ لمسی|a tablet computer|I use a tablet to read articles.|Each student received a tablet computer.
+disappointing|adjective|ناامیدکننده، کمتر از حد انتظار|a disappointing result|The final score was disappointing.|It was a disappointing result for the team.
+pad|noun|دسته‌ای از برگه‌های متصل، دفترچه|a writing pad|I bought a writing pad for the course.|She wrote the address on a pad.
+vinyl|noun|وینیل، ماده‌ای پلاستیکی با کاربردهای گوناگون|vinyl flooring|We chose vinyl flooring for the kitchen.|The seats are covered in vinyl.
+frost|noun|یخ‌زدگی سطحی، شبنم یخ‌زده|a heavy frost|A heavy frost damaged the plants.|There was frost on the windows this morning.
+meditation|noun|مراقبه، تمرین تمرکز ذهن|practise meditation|My friend practises meditation every morning.|The centre offers a short course in meditation.
+molecule|noun|مولکول، مجموعه‌ای از اتم‌های پیوندیافته|a water molecule|A water molecule contains three atoms.|The model shows the shape of the molecule.
+hormone|noun|هورمون، پیام‌رسان شیمیایی بدن|hormone levels|The researchers measured hormone levels.|The diagram shows how the hormone travels through the body.
+token|noun|نشانه یا نماد، به‌ویژه برای ابراز احساس|a token of appreciation|They gave her flowers as a token of appreciation.|Please accept this gift as a token of our gratitude.
+insulin|noun|انسولین، هورمونی که به تنظیم قند خون کمک می‌کند|insulin production|The diagram illustrates insulin production.|The students studied the role of insulin in the body.
+tick|noun|علامت تأیید، تیک در انگلیسی بریتانیایی|a tick next to|Put a tick next to the correct answer.|A green tick appears when you finish the exercise.
+grease|noun|گریس، مادهٔ چرب برای روان‌کاری|apply grease|The mechanic applied grease to the gears.|There was grease on his hands.
+plantation|noun|کشتزار بزرگ برای محصولی تجاری|a tea plantation|We visited a tea plantation in the hills.|The plantation employs local workers.
+pentagon|noun|پنج‌ضلعی|a regular pentagon|A pentagon has five sides.|Each side of a regular pentagon has the same length.
+rehearsal|noun|تمرین پیش از اجرا|a dress rehearsal|The final rehearsal lasted two hours.|We watched the dress rehearsal on Friday.
+dictator|noun|دیکتاتور، حاکم خودکامه|a military dictator|The country was ruled by a military dictator.|The novel describes life under a dictator.
+pedal|noun|پدال، بخش وسیله که با پا حرکت می‌کند|the brake pedal|The driver pressed the brake pedal.|One pedal on my bicycle is loose.
+sultan|noun|سلطان، عنوان فرمانروایی در برخی کشورها|the palace of the sultan|The sultan ordered the construction of a bridge.|The guide showed us the palace of the sultan.
+lotus|noun|نیلوفر آبی، گیاه آبزی گلدار|a lotus flower|A lotus flower opened on the pond.|The artist painted a lotus in the centre of the picture.
+dissolution|noun|انحلال، پایان رسمی فعالیت یک نهاد|the dissolution of parliament|The announcement followed the dissolution of parliament.|The agreement led to the dissolution of the partnership.
+enthusiast|noun|علاقه‌مند جدی به یک موضوع یا فعالیت|a sports enthusiast|My brother is a sports enthusiast.|The event attracted a local history enthusiast.
+cascade|noun|آبشار کوچک یا زنجیره‌ای از رخدادها|a cascade of events|The decision triggered a cascade of events.|A small cascade flows into the pool.
+microorganism|noun|ریزاندامگان، جاندار میکروسکوپی|a single microorganism|The diagram shows a single microorganism.|The students drew a microorganism in their notebooks.
+cubism|noun|کوبیسم، سبک هنری با نمایش شکل‌های هندسی|the development of cubism|The course explores the development of cubism.|The artist was influenced by cubism.
+marketing|noun|بازاریابی، شناخت نیاز مشتری و معرفی محصولات|a marketing campaign|The company launched a marketing campaign.|She works in digital marketing.
+redesign|verb|بازطراحی کردن|redesign a website|The team plans to redesign the website.|How would you redesign this room?
+soviet|adjective|مربوط به اتحاد جماهیر شوروی سابق|the Soviet Union|The map shows the former Soviet Union.|The historian studies Soviet architecture.
+khan|noun|خان، عنوان سنتی برخی فرمانروایان آسیایی|the title of khan|The ruler held the title of khan.|The book describes how the khan governed the region.
+sierra|noun|رشته‌کوه با قله‌های دندانه‌دار|a rugged sierra|A rugged sierra rises above the plain.|The road crosses the sierra before reaching the coast.
+heather|noun|خلنگ، بوته‌ای کوتاه با گل‌های ریز|purple heather|Purple heather covers the hillside.|The heather was in bloom when we visited.
+rand|noun|رَند، واحد پول آفریقای جنوبی|the South African rand|The rand is the currency of South Africa.|The value of the rand changed during the year.
+gamma|noun|گاما، سومین حرف الفبای یونانی|the Greek letter gamma|Gamma is the third letter of the Greek alphabet.|The diagram uses the Greek letter gamma.
+sol|noun|سول، واحد پول پرو|the Peruvian sol|The sol is the currency of Peru.|The graph shows changes in the value of the Peruvian sol.
+hash|noun|علامت مربع در انگلیسی بریتانیایی|the hash key|Press the hash key after entering the number.|The code starts with a hash symbol.
+meg|noun|مگ، مخفف غیررسمی مگابایت در گفتار|one meg|The file is less than one meg in size.|The attachment takes up about a meg of space.
+phi|noun|فی، بیست‌ویکمین حرف الفبای یونانی|the Greek letter phi|The diagram uses the Greek letter phi.|The teacher used phi to label the angle.
+sigma|noun|سیگما، هجدهمین حرف الفبای یونانی|the Greek letter sigma|The Greek letter sigma appears in the formula.|The students wrote sigma next to the symbol.
+derrick|noun|برج یا سازهٔ بالابر در محل حفاری|an oil derrick|The photograph shows an old oil derrick.|The derrick stood near the coast.
+radial|adjective|شعاعی، در امتداد شعاع از مرکز به بیرون|a radial pattern|The streets form a radial pattern.|Several radial roads connect the centre with the suburbs.
+proton|noun|پروتون، ذره‌ای با بار الکتریکی مثبت در هستهٔ اتم|a single proton|A proton has a positive electric charge.|The diagram shows a single proton in the nucleus.
+latex|noun|لاتکس، مادهٔ شیری‌رنگ طبیعی برخی گیاهان یا نوع مصنوعی آن|natural latex|The factory uses natural latex to make gloves.|The label states that these gloves contain no latex.
+pascal|noun|پاسکال، واحد فشار در دستگاه بین‌المللی یکاها|one pascal|One pascal equals one newton per square metre.|The pascal is a unit of pressure.
+electrode|noun|الکترود، رسانایی که جریان الکتریکی از طریق آن وارد یا خارج می‌شود|a positive electrode|The diagram labels the positive electrode.|The technician checked the connection to each electrode.
+midi|adjective|با قد تا میانهٔ ساق پا، در توصیف لباس|a midi skirt|She wore a midi skirt to the exhibition.|The shop sells both short and midi dresses.
+eta|abbreviation|زمان تخمینی رسیدن، مخفف estimated time of arrival|an updated ETA|The driver sent us an updated ETA.|Our ETA is now six o'clock.

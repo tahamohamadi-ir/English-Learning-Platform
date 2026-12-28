@@ -1,0 +1,78 @@
+import { examples } from "./examples";
+export const interviewReplies = [
+  [
+    "Yes, I do. I put appointments in my phone as soon as I arrange them, then I check the next day's schedule before bed.",
+    "I start by answering emails. After that I work on a project until lunch, and most afternoons I meet clients.",
+    "I use my phone because it can remind me to leave before an appointment. A paper calendar can't do that.",
+    "We usually start without them. If they're leading the meeting, we use the time to compare our notes.",
+    "Yes, I did. I used to finish my homework before dinner so I could play outside afterwards.",
+    examples[0][2],
+    "Yes. I'd check for engineering work the night before and leave enough time to take a bus instead.",
+    "Where possible, yes. A designer can often choose when to work, whereas a hospital has to maintain a safe number of staff on every shift. A choice of shifts might offer some flexibility there.",
+    "A theatre production is a good example. Even if each musician could practise alone, the orchestra needs to rehearse together to get the timing right.",
+    "It can. If some employees choose the most convenient hours every week, others may have to cover all the late shifts. Rotating priority would make that arrangement fairer.",
+    "Routine tasks could run overnight with very little supervision. However, maintenance staff might have to be available at unusual hours, so the change would affect different roles differently.",
+  ],
+  [
+    "Yes, especially when someone remembers something I mentioned months ago. Books and boxes of sweets are common presents where I live.",
+    "Last weekend I gave my sister a second-hand book. It was an edition she'd been trying to find.",
+    "I do, although I'm quite slow at it. I prefer plain paper with a handwritten note.",
+    "Young children often pick something they would like themselves. As they get older, they notice other people's interests more.",
+    "Yes, I keep a few in a box. I like reading the dates and little messages on the back.",
+    examples[1][2],
+    "Possibly. If someone in my family wanted to learn about my student days, I'd be happy to pass the notebook on.",
+    "An everyday object can become important if it tells us how a community lived. Families often know the story behind it, while museums can provide the conditions needed to preserve it. Ideally they should work together.",
+    "Only if the public gets something in return. A grant to repair a collection might be justified if schools can visit it or researchers can study it freely.",
+    "For reading a document, a digital copy can be more useful because people can enlarge it. For examining the paper or the ink, the original is essential.",
+    "People remember events differently. A building associated with progress for one group might remind another group of losing their homes. Public consultation can bring both perspectives into the decision.",
+  ],
+  [
+    "I prefer mornings. My neighbourhood is still quiet then, so I can read without being interrupted.",
+    "I normally go shopping on Saturday and cook with my family on Sunday. We often try a new recipe together.",
+    "I prefer working alone when I need to concentrate, but I like discussing a first draft with a small group.",
+    "I enjoyed most of it, especially science lessons. Our teacher let us design our own experiments.",
+    "I watch a demonstration and try to repeat it straight away. That usually shows me which steps I haven't understood.",
+    examples[2][2],
+    "Occasionally, but my uncle usually makes calls on his own now. Last week he even showed a friend how to do it.",
+    "Community centres could organise projects in which everyone contributes something. Younger participants might record interviews while older neighbours explain how the area has changed. They would have a reason to cooperate beyond simply attending a class.",
+    "Children are often willing to experiment without worrying about making mistakes. That attitude can help adults approach unfamiliar technology with more confidence.",
+    "They should pay for skills required by the job. For a qualification that mainly supports an employee's personal ambitions, sharing the cost may be reasonable.",
+    "Online lessons can explain the principles of swimming, for example, but they cannot give learners the physical experience of floating or controlling their breathing in water.",
+  ],
+  [
+    "I can see a small park and several blocks of flats. There used to be a car park where the trees are now.",
+    "I like sitting on the balcony in the evening. It's cool there and I can hear birds in the trees.",
+    "Yes, there's one across the street. I sometimes walk around it before breakfast.",
+    "It was a small flat above a bakery. I remember the smell of fresh bread in the mornings.",
+    "Not just yet. I'd like a larger kitchen, but I would miss being able to walk to work.",
+    examples[3][2],
+    "I'd take my grandfather. He knows the area well and would probably remember what the observatory looked like when he was young.",
+    "Cities should consider historical significance, the building's value to residents and the cost of making it safe. A former factory might be worth preserving as a library even if it has little architectural distinction.",
+    "Owners should normally cover routine repairs. When preservation rules require unusually expensive materials for a public benefit, a grant could cover part of the extra cost.",
+    "Yes, if development respects how people use the city. New housing can be built around a traditional market without removing the small businesses that give the area its character.",
+    "Strict height limits can reduce the number of homes built on expensive land. On the other hand, clear rules can shorten approval times and reduce financing costs. The effect depends on the restriction.",
+  ],
+];
+
+export const interviewQuestions = [
+  [
+    "Do you enjoy planning your day? How do you keep track of appointments?",
+    "Describe a time you had to change a plan. Say what happened, how you adapted and how you felt.",
+    "Should employers offer flexible working hours? Why might this vary across industries?",
+  ],
+  [
+    "Do you like receiving gifts? What kinds are popular where you live?",
+    "Describe an object you have kept for a long time. Explain where it came from and why it matters.",
+    "What makes some possessions culturally important? Who should preserve them?",
+  ],
+  [
+    "Do you prefer mornings or evenings? Why?",
+    "Describe an occasion when you helped someone learn something. Explain who, what and how it went.",
+    "How can societies encourage different generations to learn from each other?",
+  ],
+  [
+    "What can you see from your window? Has the view changed?",
+    "Describe a building you would like to visit. Say where it is, what it looks like and why you would go.",
+    "How should cities decide which buildings to preserve?",
+  ],
+];

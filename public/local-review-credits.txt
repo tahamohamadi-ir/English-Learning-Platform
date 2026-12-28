@@ -1,0 +1,17 @@
+Local vocabulary cross-check for the personal edition
+
+Level evidence
+- Oxford University Press, Oxford Phrase List. Fixed gaps for sb/sth were normalised for pattern matching. https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-phrase-list/Oxford%20Phrase%20List.pdf
+- Cambridge University Press & Assessment, A2 Key and B1 Preliminary lists, 2025. Exam coverage is displayed separately from the estimated level.
+https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf
+https://www.cambridgeenglish.org/images/506887-b1-preliminary-vocabulary-list.pdf
+- Dürlich, L. and François, T. (2018). EFLLex: A Graded Lexical Resource for Learners of English as a Foreign Language. https://cental.uclouvain.be/cefrlex/efllex/ . Peak of normalized frequencies derived for matching parts of speech. EFLLex-derived annotations for personal non-commercial use under CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Additional vocabulary profiles credited in review-credits.txt.
+
+Persian word comparisons
+- English Wiktionary contributors via https://kaikki.org/dictionary/Persian/ and Wiktextract (Tatu Ylönen, 2022). Persian terms matched to normalized English glosses. Adapted Wiktionary content shared under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ . See https://en.wiktionary.org/wiki/ for individual page histories.
+
+Usage checks
+- Brown Corpus and Reuters-21578 from NLTK data. Local frequency counts only. Tatoeba contributor credits accompany the sentences.
+- Local models https://huggingface.co/Xenova/multilingual-e5-small and https://huggingface.co/pszemraj/xtremedistil-l12-h384-uncased-CoLA plus spaCy en_core_web_sm. The model weights, training materials and third-party book files are not included in the web build.
+- The model outputs are screening signals. No test score, official certification or expert review is implied.

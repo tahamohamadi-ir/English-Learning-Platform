@@ -1,0 +1,135 @@
+blonde|adjective|A1|بور، دارای موی روشن|blonde hair|My sister has blonde hair and brown eyes.|Her hair was blonde when she was a child.|Oxford 3000|A2
+underground|adjective|A2|زیرزمینی|an underground station|There is an underground station near our hotel.|The museum has an underground car park.|Oxford 3000|B2
+working|adjective|A2|مربوط به کار یا اشتغال|working hours|My working hours have changed this month.|The company offers flexible working arrangements.|Oxford 3000|B1
+drunk|adjective|B1|مست، تحت تأثیر الکل|get drunk|He did not want to get drunk at the party.|She called a taxi because her friend was drunk.|Oxford 3000|
+involved|adjective|B1|درگیر، مشارکت‌کننده در کاری|involved in|Several students were involved in the project.|How many local people are involved in the campaign?|Oxford 3000|
+leading|adjective|B1|پیشرو، برجسته یا اصلی|a leading expert|She is a leading expert on urban transport.|The report identifies the leading causes of delays.|Oxford 3000|
+prepared|adjective|B1|آماده، مهیا|well prepared|The students were well prepared for the interview.|Are you prepared for a long journey?|Oxford 3000|
+concerned|adjective|B2|نگران|concerned about|Parents are concerned about air pollution near the school.|The residents became increasingly concerned as the river rose.|Oxford 3000|B1
+depressed|adjective|B2|افسرده، بسیار غمگین|feel depressed|Some people feel depressed during the winter months.|He became depressed after losing his job.|Oxford 3000|B1
+detailed|adjective|B2|مفصل، همراه با جزئیات|a detailed analysis|The article provides a detailed analysis of housing costs.|Could you give a more detailed explanation?|Oxford 3000|
+limited|adjective|B2|محدود، اندک|limited access|Rural communities often have limited access to public transport.|The study had a limited budget.|Oxford 3000|B1
+bound|adjective|B2|ناگزیر، بسیار محتمل در ساختار bound to|bound to|Delays are bound to occur during major repairs.|A sudden rise in demand is bound to affect prices.|Oxford 5000|B1
+homeless|adjective|B2|بی‌خانمان، بدون سرپناه ثابت|become homeless|Families may become homeless if rents rise sharply.|The charity offers temporary accommodation to homeless people.|Oxford 5000|B1
+promising|adjective|B2|امیدبخش، نویدبخش|promising results|The first trial produced promising results.|The new approach looks promising, but more evidence is needed.|Oxford 5000|
+shocking|adjective|B2|تکان‌دهنده، بهت‌آور|a shocking discovery|Researchers made a shocking discovery during the survey.|The report revealed shocking levels of waste.|Oxford 5000|B1
+unfortunate|adjective|B2|ناگوار، مایهٔ تأسف|an unfortunate consequence|The loss of local jobs was an unfortunate consequence of the closure.|It is unfortunate that the report omitted these figures.|Oxford 5000|B1
+capitalist|adjective|C1|سرمایه‌داری، مربوط به نظام سرمایه‌داری|a capitalist economy|Private ownership plays a central role in a capitalist economy.|The essay compares different capitalist systems.|Oxford 5000|
+communist|adjective|C1|کمونیستی، مربوط به کمونیسم|a communist government|The chapter examines education under a communist government.|The seminar focused on communist movements in Europe.|Oxford 5000|
+corresponding|adjective|C1|متناظر، مرتبط با مورد مشخص|a corresponding increase|Demand rose without a corresponding increase in supply.|Match each figure to the corresponding year.|Oxford 5000|B2
+disturbing|adjective|C1|نگران‌کننده، ناراحت‌کننده|a disturbing trend|The survey revealed a disturbing trend in school attendance.|Some viewers found the images disturbing.|Oxford 5000|
+feminist|adjective|C1|فمینیستی، مرتبط با برابری حقوق زنان|a feminist perspective|The author analyses the novel from a feminist perspective.|The course examines the history of feminist movements.|Oxford 5000|
+humanitarian|adjective|C1|بشردوستانه، مربوط به کاهش رنج انسان‌ها|humanitarian aid|The region urgently needs humanitarian aid.|The drought triggered a humanitarian crisis.|Oxford 5000|
+lesbian|adjective|C1|مربوط به زنان همجنس‌گرا|lesbian couples|The study included interviews with lesbian couples.|The exhibition celebrates the work of lesbian writers.|Oxford 5000|
+marine|adjective|C1|دریایی، مربوط به دریا|marine life|Plastic waste can harm marine life.|How do rising temperatures affect marine ecosystems?|Oxford 5000|B1
+mature|adjective|C1|بالغ، پخته یا به رشد کامل رسیده|mature trees|The park contains several mature trees.|The researchers compared young and mature plants.|Oxford 5000|B2
+rear|adjective|C1|عقبی، پشتی|the rear entrance|Visitors should use the rear entrance during the renovation.|The driver checked the rear lights before leaving.|Oxford 5000|B2
+socialist|adjective|C1|سوسیالیستی، مربوط به سوسیالیسم|socialist policies|The seminar examined socialist policies in postwar Europe.|The book traces the history of socialist thought.|Oxford 5000|
+sole|adjective|C1|تنها، یگانه|the sole source of|Tourism is the sole source of income for some families.|She was the sole author of the report.|Oxford 5000|
+associate|verb|B2|مرتبط دانستن، پیوند دادن در ذهن|associate success with|Many people associate success with a high salary.|What qualities do you associate with a good teacher?|Oxford 3000|B1
+expose|verb|B2|در معرض چیزی قرار دادن|expose children to|Busy roads can expose children to harmful levels of noise.|Does this process expose workers to dust?|Oxford 3000|B1
+bind|verb|C1|به هم پیوند دادن، بستن|bind together|The fibres bind together as the mixture dries.|Shared traditions bind generations together.|Oxford 5000|B2
+drag|verb|B2|کشیدن روی سطح|drag the file|Drag the file into the correct folder.|The box was too heavy to drag across the floor.|Oxford 3000|B1
+deforestation|noun|B2|جنگل‌زدایی، از بین بردن پوشش جنگلی|reduce deforestation|Better land management could reduce deforestation.|The researchers mapped areas affected by deforestation.|CEFR-J|
+auxiliary|adjective|B1|کمکی، پشتیبان|auxiliary verb|In the question “Do you agree?”, do is an auxiliary verb.|The hospital has an auxiliary power supply.|CEFR-J|
+bent|adjective|B1|خمیده، کج|a bent nail|He pulled a bent nail out of the board.|Keep your knees slightly bent.|CEFR-J|
+burning|adjective|B1|سوزان، همراه با حس سوزش|a burning sensation|She felt a burning sensation in her throat.|The burning heat of the midday sun drove us indoors.|CEFR-J|
+cherished|adjective|B2|عزیز و ارزشمند|a cherished memory|That summer remains a cherished memory.|The photograph is one of my most cherished possessions.|CEFR-J|
+dated|adjective|B2|قدیمی و ازمدافتاده|looks dated|The layout already looks dated.|Some of the textbook’s examples seem rather dated.|CEFR-J|
+demanding|adjective|B2|دشوار و نیازمند تلاش زیاد|physically demanding|Farm work can be physically demanding.|She took a demanding course in statistics.|CEFR-J|
+devoted|adjective|B2|فداکار، بسیار پایبند|a devoted father|He was a devoted father to his three children.|She is deeply devoted to her students.|CEFR-J|
+elective|adjective|B2|اختیاری، قابل انتخاب|elective courses|Students choose two elective courses in their final year.|The seminar is elective for science students.|CEFR-J|
+given|adjective|A2|معین، مشخص|at any given time|Only six visitors can enter at any given time.|The graph shows the temperature at a given depth.|CEFR-J|
+growing|adjective|B2|رو به افزایش|growing demand|There is growing demand for affordable housing.|A growing number of graduates work remotely.|CEFR-J|
+healing|adjective|B1|التیام‌بخش، شفابخش|a healing effect|Music had a healing effect on the grieving family.|She wrote about the healing power of friendship.|CEFR-J|
+miniature|adjective|B2|بسیار کوچک، در مقیاس کوچک|a miniature model|Students built a miniature model of the bridge.|A miniature camera fits inside the device.|CEFR-J|
+oval|adjective|B2|بیضی‌شکل|an oval table|We sat around an oval table.|The leaves are oval and dark green.|CEFR-J|
+possessive|adjective|B1|ملکی، نشان‌دهندهٔ مالکیت در دستور زبان|possessive case|We use the possessive case to show ownership.|The possessive form of child is child’s.|CEFR-J|
+serial|adjective|B2|پیاپی، مربوط به یک رشته یا توالی|serial number|Each device has a unique serial number.|The laboratory uses serial measurements to track changes over time.|CEFR-J|
+sour|adjective|B1|ترش، دارای مزهٔ اسیدی|a sour taste|The berries have a sour taste.|These apples are too sour to eat raw.|CEFR-J|
+spiral|adjective|B1|مارپیچ|a spiral staircase|A spiral staircase leads to the roof.|The diagram shows a spiral pattern.|CEFR-J|
+stern|adjective|B2|جدی و سخت‌گیرانه|a stern warning|The referee gave both players a stern warning.|Her voice was stern but calm.|CEFR-J|
+swollen|adjective|B1|متورم، ورم‌کرده|a swollen ankle|He missed the match because of a swollen ankle.|My fingers were still swollen the next morning.|CEFR-J|
+upright|adjective|B2|قائم، راست و عمودی|an upright position|Keep the bottle in an upright position.|An upright posture makes the screen easier to see.|CEFR-J|
+all|determiner|A1|همهٔ، تمامِ|all students|All students have access to the library.|Did you use all the water?|CEFR-J|
+another|determiner|A1|یک مورد دیگر، یکی دیگر از همان نوع|another question|May I ask another question?|We do not need another meeting.|CEFR-J|
+every|determiner|A1|هر، تک‌تکِ اعضای یک گروه|every student|Every student has a locker.|Does every room have a window?|CEFR-J|
+last|determiner|A2|گذشته، قبلی در اشاره به زمان|last year|Sales rose sharply last year.|Did you attend the lecture last week?|CEFR-J|
+least|determiner|A2|کمترین مقدار از چیزی|the least bit|There was not the least bit of evidence to support the claim.|Which machine uses the least energy?|CEFR-J|
+less|determiner|A2|مقدار کمتری از چیزی|less time|We spend less time commuting now.|Does the new engine use less fuel?|CEFR-J|
+more|determiner|A1|مقدار یا تعداد بیشتری از چیزی|more information|Do you need more information?|More people travel by train now than in 2010.|CEFR-J|
+neither|determiner|B2|هیچ‌یک از دو مورد، پیش از اسم مفرد|neither option|Neither option meets our needs.|Neither student was absent.|CEFR-J|
+other|determiner|A1|دیگر، غیر از مورد ذکرشده|other countries|How do other countries fund education?|The other two samples were identical.|CEFR-J|
+several|determiner|A2|چند، چندین، پیش از اسم جمع|several reasons|There are several reasons for the decline.|We did not hear from them for several weeks.|CEFR-J|
+such|determiner|A2|چنین، از این نوع|such a small sample|Can we draw conclusions from such a small sample?|Such changes take time.|CEFR-J|
+beneath|preposition|B1|در زیرِ، پایین‌تر از|beneath the surface|The roots spread beneath the surface of the soil.|What lies beneath the ice?|CEFR-J|
+including|preposition|B1|از جمله، با احتسابِ|including children|All visitors, including children, need a ticket.|The trip costs £80, including lunch.|CEFR-J|
+could|modal auxiliary|A1|می‌توانست، بیان توانایی در گذشته|could swim|I could swim when I was six.|Could you read before you started school?|CEFR-J|
+should|modal auxiliary|A1|بهتر است، برای توصیه|should check|You should check the figures before submitting the report.|Should we include a summary?|CEFR-J|
+shall|modal auxiliary|A2|برای پیشنهاد یا اعلام آمادگی با I و we|shall we|Shall we compare the two charts?|Shall I open the window?|CEFR-J|
+wherever|conjunction|B1|هر جا که، فارغ از اینکه کجا|wherever you go|Take a notebook wherever you go.|Wherever she works, she makes friends quickly.|CEFR-J|
+fuse|verb|C1|ذوب و ترکیب کردن، در هم آمیختن|fuse together|The two metal strips fuse together under intense heat.|Good teachers fuse clear explanation with active practice.|Octanove|
+bypass|verb|C1|دور زدن، عبور از کنارِ|bypass the city centre|A new ring road allows heavy lorries to bypass the city centre.|Some passengers tried to bypass the standard security checks.|Octanove|
+violet|adjective|C1|بنفش روشن، ارغوانی|a violet sky|A violet sky appeared above the hills just after sunset.|The botanical guide described small violet flowers along the path.|Octanove|
+browse|verb|B2|مرور کردن، گشتن در|browse the shelves|Visitors can browse the shelves before choosing a book to borrow.|Many shoppers browse online reviews before buying electronics.|CEFR-J|
+fade|verb|B1|محو شدن، کمرنگ شدن|fade gradually|Bright colours often fade gradually in direct sunlight.|Memories of minor details tend to fade over several years.|CEFR-J|
+dissolve|verb|B1|حل شدن، حل کردن|dissolve in water|Salt can dissolve in water more quickly when the liquid is warm.|Stir the mixture until the sugar begins to dissolve completely.|CEFR-J|
+rewrite|verb|B1|بازنویسی کردن|rewrite the paragraph|Please rewrite the paragraph using clearer linking words.|Authors frequently rewrite early drafts after receiving feedback.|CEFR-J|
+scatter|verb|B1|پراکنده کردن، پاشیدن|scatter seeds|Farmers scatter seeds evenly across the prepared field.|Strong winds caused the dry leaves to scatter across the pavement.|CEFR-J|
+soar|verb|B2|به شدت اوج گرفتن، بالا رفتن|soar sharply|Housing prices can soar sharply when supply fails to match demand.|Solar panel installations continued to soar throughout the decade.|CEFR-J|
+sweep|verb|B2|جارو کردن، فراگرفتن|sweep the floor|Volunteers helped sweep the floor after the community meeting.|Heavy rain is expected to sweep across the northern coast tonight.|CEFR-J|
+stride|verb|B2|گام‌های بلند برداشتن|stride confidently|She began to stride confidently towards the lecture hall.|Commuters often stride rapidly across the station during peak hours.|CEFR-J|
+surrender|verb|B2|تسلیم شدن، واگذار کردن|refuse to surrender|The besieged defenders continued to refuse to surrender despite shortages.|Visitors must surrender large bags before entering the archive room.|CEFR-J|
+alternate|verb|B2|به نوبت عوض کردن یا شدن|alternate between|The training sessions alternate between theory workshops and practical drills.|Weather forecasts suggest days will alternate between sunshine and light rain.|CEFR-J|
+lower|verb|B2|کاهش دادن، پایین آوردن|lower energy costs|Better insulation can lower energy costs during colder months.|Drivers should lower their speed near schools and crossings.|CEFR-J|
+swell|verb|B1|متورم شدن، باد کردن|begin to swell|An injured ankle can begin to swell shortly after a fall.|Rivers often swell rapidly following several days of heavy rain.|CEFR-J|
+faithful|adjective|B1|وفادار، دقیق و پایبند|a faithful friend|He remained a faithful friend throughout the difficult years.|The museum created a faithful copy of the original wooden boat.|CEFR-J|
+moody|adjective|B2|دمدمی‌مزاج، عبوس|become moody|Teenagers may become moody when they do not get enough sleep.|A moody sky hung over the harbour before the storm arrived.|CEFR-J|
+earnest|adjective|B1|جدی و صادقانه|an earnest effort|The committee made an earnest effort to include local feedback.|She spoke in an earnest tone about protecting coastal habitats.|CEFR-J|
+supernatural|adjective|B2|ماوراءطبیعی، فراطبیعی|supernatural forces|Many ancient myths attributed storms to supernatural forces.|The novel explores supernatural events inside an isolated house.|CEFR-J|
+dread|verb|B2|به‌شدت ترسیدن از، هراس داشتن از|dread the exam|Students who leave revision too late often dread the exam.|Many commuters dread winter delays on rural train lines.|CEFR-J|
+blur|verb|B2|تار شدن، مبهم کردن|blur the boundary|Remote working can blur the boundary between home and office life.|Heavy rain began to blur the view through the windscreen.|CEFR-J|
+rhyme|verb|B2|هم‌قافیه بودن|rhyme with|The word light can rhyme with night in spoken English.|Children's songs often rhyme to make new phrases easier to remember.|CEFR-J|
+bully|verb|B2|قلدری کردن، آزار دادن|bully younger pupils|Strict school policies aim to stop older students who bully younger pupils.|No employee should bully colleagues into staying silent.|CEFR-J|
+sneak|verb|B2|دزدکی رفتن یا آوردن|sneak out|Two teenagers tried to sneak out before the evening curfew began.|The cat managed to sneak into the kitchen through the open door.|CEFR-J|
+massacre|noun|B2|قتل‌عام، کشتار جمعی|a brutal massacre|Historians documented a brutal massacre that reshaped the border region.|Survivors recalled the massacre decades after the conflict ended.|CEFR-J|
+bore|verb|B1|حوصلهٔ کسی را سر بردن|bore the audience|Long technical speeches without examples often bore the audience.|The repetitive film began to bore younger viewers after ten minutes.|CEFR-J|
+weed|noun|B2|علف هرز|remove every weed|Gardeners worked all morning to remove every weed between the rows.|A stubborn weed pushed up through a narrow crack in the pavement.|CEFR-J|
+animate|verb|B2|جان بخشیدن به، انیمیشن ساختن|animate the scene|Artists used new software to animate the scene with fluid movement.|Her clear storytelling helped animate the entire history lecture.|CEFR-J|
+foul|adjective|B2|نامطبوع، زننده، نامساعد|a foul smell|A foul smell drifted from the blocked drainage pipe near the road.|Outdoor matches were delayed because of foul weather along the coast.|CEFR-J|
+whip|verb|B2|هم زدن سریع، شلاق زدن|whip the cream|Use a clean whisk to whip the cream until soft peaks form.|Strong autumn gusts began to whip rain across the ferry deck.|CEFR-J|
+toss|verb|B1|پرتاب کردن آرام، انداختن|toss the keys|He managed to toss the keys onto the table before leaving.|Participants were asked to toss a coin ten times in the trial.|CEFR-J|
+roast|verb|A2|برشته یا کباب کردن|roast vegetables|Many families prefer to roast vegetables in the oven with olive oil.|We plan to roast the potatoes for forty minutes before dinner.|CEFR-J|
+chop|verb|B2|خرد کردن با چاقو|chop the onions|Please chop the onions finely before heating the pan.|Volunteers helped chop wood for the winter shelter.|CEFR-J|
+roar|verb|B2|غرش کردن، صدای بلند درآوردن|roar loudly|Crowds began to roar loudly when the winning goal was scored.|Heavy lorries roar past the ground-floor flat every morning.|CEFR-J|
+corporal|adjective|B2|بدنی، جسمی|corporal punishment|Most schools strictly prohibit corporal punishment under national law.|The report examined debates surrounding corporal discipline in history.|CEFR-J|
+muse|verb|B2|در اندیشه فرو رفتن، تأمل کردن|muse over|She sat by the window to muse over the survey findings.|Historians still muse on how the stone bridge survived so long.|CEFR-J|
+tame|adjective|B2|رام، اهلی|a tame bird|A tame bird perched calmly beside the garden bench.|The park kept several tame deer that visitors could observe safely.|CEFR-J|
+mash|verb|B1|له کردن، پوره کردن|mash the potatoes|Boil them until soft, then mash the potatoes with a little butter.|She used a fork to mash ripe bananas for the morning bread.|CEFR-J|
+curl|noun|B2|فرِ مو، حلقه یا پیچ|a tight curl|A tight curl fell across her forehead during the outdoor walk.|Water formed a curl around the stone pier as the tide rose.|CEFR-J|
+haunting|adjective|B2|تأثیرگذار و فراموش‌نشدنی|a haunting melody|The documentary closed with a haunting melody played on a cello.|Reviewers praised the haunting photographs of abandoned stations.|CEFR-J|
+standby|adjective|B2|آماده‌باش، رزرو|a standby ticket|Students often buy a standby ticket to lower travel costs.|A standby generator keeps the hospital lights running during outages.|CEFR-J|
+itch|verb|B2|خاریدن، خارش داشتن|begin to itch|Dry winter air can cause sensitive skin to begin to itch.|Wool scarves often make my neck itch after a few minutes.|CEFR-J|
+glide|noun|B1|حرکت نرم و سر خوردن|a smooth glide|The skater finished her turn with a smooth glide across the ice.|Engineers adjusted the wing shape for a quieter glide.|CEFR-J|
+tropic|adjective|B2|گرمسیری، استوایی|tropic regions|Heavy seasonal rain shapes farming across tropic regions.|The greenhouse recreates warm tropic air for rare ferns.|CEFR-J|
+shiver|verb|B1|لرزیدن از سرما یا ترس|shiver in the cold|Commuters waited outside and began to shiver in the cold wind.|Even brief rain made the wet puppy shiver beside the gate.|CEFR-J|
+bellow|verb|B2|نعره زدن، با صدای بلند فریاد کشیدن|bellow instructions|Coaches sometimes bellow instructions across the noisy stadium.|He tried not to bellow over the sound of the printing press.|CEFR-J|
+grouping|noun|B1|گروه‌بندی، دسته‌بندی|a logical grouping|The table uses a logical grouping to compare five age brackets.|Clear grouping helps readers spot the main trend quickly.|CEFR-J|
+homeward|adjective|B2|به سوی خانه، بازگشتی|the homeward journey|Traffic slowed noticeably during the homeward journey after work.|Heavy fog delayed every homeward flight until midnight.|CEFR-J|
+turning|noun|B1|پیچ، خروجی، نقطهٔ عطف|the next turning|Take the next turning on the left to reach the main library.|The 2015 policy marked a turning point in local rail investment.|CEFR-J|
+stammer|verb|B2|لکنت داشتن، با تپق حرف زدن|stammer nervously|Some candidates stammer nervously during the first minute of an interview.|Slowing down briefly helps learners who stammer under time pressure.|CEFR-J|
+clone|verb|A2|شبیه‌سازی کردن، همتاسازی کردن|clone the plant|Scientists can clone the plant in a laboratory to preserve rare traits.|The tool allows engineers to clone a server setup in minutes.|CEFR-J|
+preschool|adjective|B1|پیش‌دبستانی|preschool children|Early reading programmes support preschool children before primary school.|Councils expanded free preschool places for working parents.|CEFR-J|
+onstage|adjective|B1|روی صحنه|an onstage performance|Critics praised an onstage performance throughout the play.|Lighting adjustments improved every onstage transition last night.|CEFR-J|
+compress|noun|B2|کمپرس سرد یا گرم|a cold compress|Apply a cold compress for fifteen minutes to reduce mild swelling.|First-aid kits should include a clean cloth for a wet compress.|CEFR-J|
+zoom|noun|B2|بزرگ‌نمایی، زوم|optical zoom|Cameras with optical zoom capture distant birds without blurring details.|Digital zoom can reduce sharpness compared with a larger lens.|CEFR-J|
+being|noun|A2|موجود، انسان زنده|human being|Every human being needs safe drinking water and adequate shelter.|The study considers how stress affects each living being differently.|CEFR-J|
+droop|noun|B2|افتادگی، خم‌شدگی|a noticeable droop|Inspectors noted a noticeable droop along the ageing wooden shelf.|Her shoulders showed a slight droop after the long shift.|CEFR-J|
+referent|adjective|B2|ارجاع‌دهنده، مبنای ارجاع|a referent expression|A referent expression links a pronoun clearly back to an earlier noun.|Writers avoid ambiguity by keeping every referent term specific.|CEFR-J|
+wizard|adjective|B1|ماهرانه، شگفت‌انگیز (غیررسمی)|a wizard idea|She proposed a wizard idea to cut laboratory waiting times.|His wizard fix solved the printer delay in seconds.|CEFR-J|
+tack|verb|B2|کوک زدن، سنجاق کردن موقت|tack the notice|Please tack the notice onto the wooden board beside the hall.|She learned how to tack two fabric edges before stitching.|CEFR-J|
+trample|noun|B2|صدای لگدمال کردن، زیر پا گذاشتن|the trample of feet|We heard the trample of feet echoing down the stone corridor.|Heavy trample near the path gradually wore away the soft grass.|CEFR-J|
+dazzle|noun|B1|درخشش خیره‌کننده|the sudden dazzle|Sunglasses protect drivers from the sudden dazzle of winter sun.|She shielded her eyes against the bright dazzle on the water.|CEFR-J|
+traverse|noun|B2|عبور، پیمایش عرضی|a steep traverse|Climbers paused halfway across a steep traverse above the valley.|The guide mapped a safer traverse along the lower ridge.|CEFR-J|
+paramedic|adjective|B2|مربوط به امدادپزشکی|paramedic training|New ambulance staff complete intensive paramedic training before deployment.|The report praised rapid paramedic support during major events.|CEFR-J|
+soviet|noun|B2|شورا، عضو شورای شوروی (تاریخی)|a local Soviet|The chapter traces how a local Soviet managed urban factories.|Historians analysed records kept by each regional Soviet.|CEFR-J|

@@ -1,0 +1,60 @@
+abstract|significant|قابل‌توجه|adjective|substantial|negligible|significance, significantly|a significant improvement|The new timetable led to a significant improvement in punctuality.|In my view, cost is a significant barrier to participation.
+science|robust|محکم و قابل اتکا در پژوهش|adjective|sound|unreliable|robustness, robustly|robust evidence|We need robust evidence before extending the pilot.|The results remained robust when smaller firms were excluded.
+nature|mitigate|از شدت اثر منفی کاستن|verb|alleviate|exacerbate|mitigation|mitigate the impact|Trees can mitigate the impact of extreme heat.|The grant helped mitigate the effects of rising rents.
+society|exacerbate|وخیم‌تر کردن|verb|aggravate|alleviate|exacerbation|exacerbate inequality|Unequal access to training may exacerbate inequality.|The decision exacerbated an existing housing shortage.
+society|alleviate|از شدت مشکل یا رنج کاستن|verb|ease|worsen|alleviation|alleviate poverty|Cash transfers can help alleviate poverty.|The extra buses alleviated congestion during the festival.
+money|allocate|اختصاص دادن منابع|verb|assign|withhold|allocation, reallocate|allocate resources|Schools need to allocate resources fairly.|The city allocated half its budget to public transport.
+abstract|inevitable|اجتناب‌ناپذیر|adjective|unavoidable|avoidable|inevitably, inevitability|an inevitable consequence|Job losses are not an inevitable consequence of automation.|A brief delay seemed inevitable once the storm began.
+work|incentive|مشوق|noun|inducement|disincentive|incentivise, incentives|financial incentive|The scheme offers a financial incentive to cycle to work.|What incentive do employers have to train temporary staff?
+health|prevalent|شایع و گسترده|adjective|widespread|rare|prevalence|particularly prevalent|The condition was particularly prevalent among older patients.|This attitude is less prevalent than it was a decade ago.
+science|empirical|مبتنی بر مشاهده و تجربه|adjective|observational|theoretical|empirically|empirical evidence|There is little empirical evidence for the claim.|The model needs to be tested empirically.
+science|inference|استنباط از شواهد|noun|deduction||infer, inferential|draw an inference|It is difficult to draw an inference from a single observation.|The final paragraph supports a different inference.
+science|plausible|موجه و باورپذیر|adjective|credible|implausible|plausibility, plausibly|a plausible explanation|A change in sampling provides a plausible explanation.|The theory sounds plausible but remains untested.
+science|causal|علّی|adjective|cause-and-effect||cause, causality|a causal link|The survey cannot establish a causal link between income and sleep.|Two trends can move together without a causal relationship.
+science|correlation|همبستگی|noun|association||correlate, correlated|a positive correlation|There was a positive correlation between age and income.|A correlation alone does not establish cause and effect.
+science|valid|معتبر و از نظر استدلال پذیرفتنی|adjective|sound|invalid|validity, validate|a valid comparison|Without a control group, a valid comparison is difficult.|Her objection remains valid even if costs fall.
+science|bias|سوگیری|noun|partiality|impartiality|biased, unbiased|selection bias|Recruiting only volunteers can introduce selection bias.|The editors removed language that suggested political bias.
+science|representative|نمایندهٔ ویژگی‌های گروه|adjective|typical|unrepresentative|represent, representation|a representative sample|A representative sample should include rural households.|The pilot group was not representative of the whole population.
+science|ambiguous|دارای بیش از یک تفسیر|adjective|open to interpretation|unambiguous|ambiguity, ambiguously|an ambiguous statement|The survey contained an ambiguous statement about pay.|I asked the examiner to clarify an ambiguous phrase.
+science|consistent|همخوان و سازگار|adjective|compatible|inconsistent|consistency, consistently|consistent with the evidence|The explanation is consistent with the evidence.|Her conclusions were consistent with earlier findings.
+abstract|substantial|چشمگیر از لحاظ مقدار|adjective|considerable|minor|substantially|a substantial increase|The graph shows a substantial increase in rail travel.|A substantial proportion of applicants had prior experience.
+money|marginal|ناچیز از نظر اندازهٔ تغییر|adjective|slight|substantial|marginally|a marginal decline|The final quarter saw a marginal decline in sales.|The difference between the estimates was marginal.
+money|fluctuate|نوسان داشتن|verb|vary|remain stable|fluctuation, fluctuating|fluctuate considerably|Electricity prices can fluctuate considerably.|The rate fluctuated between 12 and 15 per cent.
+money|stagnate|رشد نکردن و در رکود ماندن|verb|stall|grow|stagnation, stagnant|wages stagnate|Real wages may stagnate despite rising output.|Demand stagnated in the final year.
+money|revenue|درآمد پیش از کسر هزینه‌ها|noun|income||revenues|generate revenue|The new service could generate revenue for the council.|Revenue rose even though the company made a loss.
+money|expenditure|مخارج|noun|spending||expend, expenditures|public expenditure|Public expenditure on education doubled over the period.|Housing accounted for a third of household expenditure.
+money|viable|عملی و قابل دوام|adjective|feasible|unviable|viability|economically viable|The route is only economically viable in summer.|Is working from home a viable option for everyone?
+money|scarcity|کمبود منابع|noun|shortage|abundance|scarce, scarcely|water scarcity|Water scarcity affects both farming and industry.|The scarcity of reliable data limited our analysis.
+city|infrastructure|زیرساخت|noun|basic facilities||infrastructural|transport infrastructure|The region has invested in transport infrastructure.|Ageing infrastructure can discourage new businesses.
+city|urbanisation|شهرنشینی و گسترش شهرها|noun|urban growth||urban, urbanise|rapid urbanisation|Rapid urbanisation has increased demand for housing.|The chart compares rates of urbanisation across three regions.
+nature|sustainable|پایدار و قابل تداوم|adjective|viable in the long term|unsustainable|sustain, sustainability|sustainable development|Sustainable development requires long-term planning.|Current consumption levels are unlikely to be sustainable.
+nature|deplete|ذخایر را به‌تدریج کاهش دادن|verb|use up|replenish|depletion, depleted|deplete natural resources|Intensive farming can deplete natural resources.|Overuse has depleted local groundwater reserves.
+nature|conserve|حفظ و صرفه‌جویی کردن|verb|preserve|waste|conservation, conserving|conserve energy|Better insulation helps households conserve energy.|The museum uses low lighting to conserve fragile materials.
+nature|biodiversity|تنوع زیستی|noun|biological diversity||biodiverse|protect biodiversity|Wildlife corridors can help protect biodiversity.|The loss of biodiversity may affect food production.
+nature|renewable|تجدیدپذیر|adjective|replenishable|non-renewable|renew, renewal|renewable energy|The island is investing in renewable energy.|Wind is a renewable resource.
+school|acquire|مهارت یا دانش کسب کردن|verb|gain|lose|acquisition|acquire practical skills|Placements help students acquire practical skills.|How did you acquire such a wide vocabulary?
+school|retain|در ذهن نگه داشتن|verb|remember|forget|retention|retain information|I find it easier to retain information through practice.|Students retained more vocabulary after repeated tests.
+school|compulsory|اجباری|adjective|mandatory|optional|compulsion, compulsorily|compulsory education|The debate concerns the length of compulsory education.|Attendance is compulsory for first-year students.
+school|enhance|بهبود دادن یا تقویت کردن|verb|improve|impair|enhancement|enhance understanding|Diagrams can enhance understanding of complex processes.|Feedback enhanced the quality of the final report.
+school|undermine|به‌تدریج تضعیف کردن|verb|weaken|strengthen|undermining|undermine confidence|Conflicting advice can undermine confidence.|The missing records undermine the author's argument.
+work|productivity|بهره‌وری|noun|output per unit of input||productive, productively|improve productivity|Better equipment can improve productivity.|Productivity rose while working hours fell.
+work|flexible|انعطاف‌پذیر|adjective|adaptable|rigid|flexibility, flexibly|flexible working hours|Parents often value flexible working hours.|The course offers a flexible timetable.
+work|inefficient|کم‌بازده و همراه با اتلاف|adjective|wasteful|efficient|inefficiency, inefficiently|an inefficient process|Collecting the same data twice is an inefficient process.|Older heating systems are often inefficient.
+society|equitable|منصفانه|adjective|fair|inequitable|equity, equitably|equitable access|The reform aims to ensure equitable access to healthcare.|An equal payment is not always an equitable solution.
+society|disparity|شکاف یا تفاوت چشمگیر|noun|gap|parity|disparities|income disparity|The graph reveals a growing income disparity.|Regional disparities remain a concern.
+society|diverse|گوناگون|adjective|varied|uniform|diversity, diversify|a diverse population|The city has a diverse population.|The study included people from diverse backgrounds.
+society|detrimental|زیان‌آور|adjective|harmful|beneficial|detriment|detrimental to health|Lack of sleep can be detrimental to health.|Noise had a detrimental effect on concentration.
+society|impose|تحمیل یا وضع کردن|verb|enforce|lift|imposition|impose restrictions|The council may impose restrictions on traffic.|The new rules imposed extra costs on retailers.
+society|subsidise|یارانه دادن|verb|support financially||subsidy, subsidised|subsidise public transport|Should governments subsidise public transport?|The city subsidised fares for low-income households.
+technology|obsolete|منسوخ|adjective|outdated|up to date|obsolescence|become obsolete|Some devices become obsolete within a few years.|The new software made the old system obsolete.
+technology|facilitate|آسان‌تر کردن|verb|enable|hinder|facilitation, facilitator|facilitate communication|Shared workspaces can facilitate communication.|The new system facilitates access to local records.
+technology|hinder|مانع پیشرفت شدن|verb|impede|facilitate|hindrance|hinder progress|Unreliable internet access can hinder progress.|Shortages hindered the research project.
+abstract|justify|دلیل کافی ارائه کردن|verb|warrant||justification, justified|justify the expense|Do the benefits justify the expense?|The evidence does not justify such a broad conclusion.
+abstract|outweigh|برتری داشتن از نظر اهمیت|verb|exceed|be outweighed by|outweighed, outweighing|outweigh the risks|The benefits may outweigh the risks.|For me, the savings outweigh the inconvenience.
+abstract|acknowledge|پذیرفتن یا اذعان کردن|verb|recognise|deny|acknowledgement|acknowledge a limitation|The authors acknowledge a limitation of their study.|I acknowledge that the policy has drawbacks.
+abstract|contradict|در تضاد بودن با|verb|conflict with|support|contradiction, contradictory|contradict a claim|The figures contradict a claim made in the report.|Two witnesses contradicted each other.
+abstract|consequently|در نتیجه|adverb|as a result||consequence, consequent|and consequently|Demand fell and consequently prices declined.|The bus was cancelled. Consequently, I arrived late.
+abstract|nevertheless|با این حال|adverb|nonetheless||nonetheless, however|but nevertheless|The task was demanding but nevertheless rewarding.|The sample was small. Nevertheless, the pattern was clear.
+abstract|predominantly|عمدتاً|adverb|mainly||predominant, predominate|predominantly rural|The district is predominantly rural.|The course attracts predominantly international students.
+abstract|gradually|به‌تدریج|adverb|progressively|abruptly|gradual|increase gradually|The figures increase gradually over the first decade.|I gradually became more confident in discussions.
+abstract|negligible|آن‌قدر کوچک که قابل چشم‌پوشی است|adjective|insignificant|substantial|negligibly|a negligible effect|The change had a negligible effect on demand.|The cost difference was negligible.

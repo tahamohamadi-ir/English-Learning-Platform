@@ -1,0 +1,60 @@
+33|sibling|خواهر یا برادر|noun|siblings|an older sibling|My older sibling taught me to swim.|Do you have any siblings?
+33|household|خانوار|noun|households|household income|The survey covered 500 households.|Average household income rose slightly.
+33|relative|یکی از خویشاوندان|noun|related, relation|a close relative|A close relative looked after me.|Several relatives live abroad.
+34|upbringing|شیوهٔ تربیت در کودکی|noun|bring up|a strict upbringing|My upbringing shaped my attitude to money.|She had a fairly strict upbringing.
+34|adolescence|دورهٔ نوجوانی|noun|adolescent|during adolescence|My interests changed during adolescence.|The study follows children into adolescence.
+35|influence|تأثیر گذاشتن بر|verb|influential, influence|influence a decision|My teacher influenced my career choice.|Prices can influence what people buy.
+35|bond|پیوند عاطفی|noun|bonding|form a strong bond|I formed a strong bond with my cousin.|Music strengthened the bond between us.
+36|interact|تعامل داشتن|verb|interaction, interactive|interact with peers|Children interact with peers through play.|The two systems interact in complex ways.
+37|acquire|کسب کردن|verb|acquisition|acquire knowledge|I acquired new skills at work.|Children acquire vocabulary through conversation.
+37|retain|در ذهن نگه داشتن|verb|retention|retain information|I retain more information when I take notes.|Short breaks may help learners retain new words.
+38|beneficial|سودمند|adjective|benefit|beneficial to health|Walking is beneficial to health.|I found the feedback particularly beneficial.
+38|prevent|جلوگیری کردن|verb|prevention, preventive|prevent someone from doing something|A knee injury prevented me from running.|Simple barriers can prevent accidents.
+39|routine|روال همیشگی|noun|routinely|a daily routine|Cycling is part of my daily routine.|My routine changes at weekends.
+40|attend|در جلسه یا کلاس حاضر شدن|verb|attendance, attendee|attend a seminar|Nearly fifty students attended the seminar.|Did you attend the first class?
+40|assess|ارزیابی کردن|verb|assessment|assess progress|Our tutor assesses progress every month.|The trial assessed the effects of feedback.
+40|compulsory|اجباری|adjective|compulsorily|compulsory education|Attendance was compulsory in the first term.|Should language classes be compulsory?
+42|clarify|روشن و شفاف کردن|verb|clarification, clarity|clarify a misunderstanding|Could you clarify the last point?|We met to clarify our roles.
+42|convey|مفهوم یا احساسی را منتقل کردن|verb|conveyed, conveying|convey a message|A diagram can convey a complex idea.|His tone conveyed disappointment.
+43|commute|مسیر خانه تا محل کار را مرتب رفتن|verb|commuter, commuting|commute by train|I commute by train twice a week.|How far do you commute each day?
+43|accessible|قابل دسترسی|adjective|access, accessibility|accessible to everyone|The station is accessible to wheelchair users.|The new website makes local data more accessible.
+44|preserve|حفظ و نگهداری کردن|verb|preservation|preserve cultural heritage|The town preserved the original market hall.|How can we preserve local traditions?
+45|threaten|تهدید کردن|verb|threat, threatened|threaten biodiversity|Rising temperatures threaten coral reefs.|Several local species are threatened by habitat loss.
+45|decline|کاهش یافتن|verb|a decline, declining|decline steadily|Visitor numbers declined steadily after May.|The unemployment rate declined by two percentage points.
+46|explore|کاوش یا بررسی کردن|verb|exploration, explorer|explore an alternative|The probe explored the surface of Mars.|The essay explores alternatives to car travel.
+48|efficient|کارآمد با اتلاف کم|adjective|efficiency, efficiently|energy-efficient appliances|The new engine is more efficient.|An efficient system wastes less time.
+48|effective|اثربخش در رسیدن به هدف|adjective|effect, effectiveness|an effective solution|The campaign was effective in reducing waste.|A solution can be effective but expensive.
+49|privacy|حریم خصوصی|noun|private, privately|protect personal privacy|The app lets users manage their privacy settings.|Cameras in classrooms raise concerns about privacy.
+49|reliable|قابل اعتماد|adjective|rely, reliability, reliably|a reliable indicator|The bus service is reliable in winter.|One observation is rarely a reliable indicator.
+50|expand|گسترش پیدا کردن یا دادن|verb|expansion|expand into new markets|The company expanded into Asia.|The local economy expanded last year.
+51|congestion|ازدحام و ترافیک سنگین|noun|congested|ease traffic congestion|Better bus services could ease congestion.|Congestion is worst near the bridge.
+51|infrastructure|زیرساخت|noun|infrastructural|invest in infrastructure|The city invested in transport infrastructure.|Ageing infrastructure needs regular maintenance.
+52|sustainable|پایدار در بلندمدت|adjective|sustainability, sustain|sustainable development|We need a sustainable source of energy.|Is this rate of growth sustainable?
+52|reduce|کاهش دادن|verb|reduction, reduced|reduce waste|Refill stations can reduce plastic waste.|The company reduced its energy use by ten per cent.
+54|consume|مصرف کردن|verb|consumption, consumer|consume electricity|Old appliances consume more electricity.|How much fuel does the journey consume?
+54|scarce|کمیاب|adjective|scarcity|scarce resources|Fresh water is scarce in summer.|The council must allocate scarce resources carefully.
+55|recruit|استخدام یا جذب کردن|verb|recruitment, recruiter|recruit staff|The hospital recruited ten nurses.|Researchers recruited volunteers through local schools.
+55|unemployment|بیکاری|noun|unemployed, employment|the unemployment rate|Unemployment fell in the final quarter.|The unemployment rate remained below five per cent.
+56|regulate|با مقررات کنترل کردن|verb|regulation, regulatory|regulate an industry|The agency regulates water prices.|Should governments regulate online advertising?
+57|bias|سوگیری|noun|biased, unbiased|selection bias|The sample may show selection bias.|The editor checked the report for political bias.
+58|creative|خلاق|adjective|creativity, create|creative thinking|Music lessons encourage creative thinking.|We need a creative solution to this problem.
+60|precise|دقیق و مشخص|adjective|precision, precisely|a precise definition|The lecturer gave a precise definition.|Can you be more precise about the date?
+60|ambiguous|دارای چند برداشت ممکن|adjective|ambiguity, unambiguous|ambiguous wording|The question was ambiguous.|Ambiguous wording can affect survey results.
+61|evidence|شواهد و مدارک|noun|evident, evidently|compelling evidence|There is little evidence for this claim.|The study provides compelling evidence of change.
+61|analyse|تجزیه و تحلیل کردن|verb|analysis, analytical, analyses|analyse data|We analysed the survey data.|The report analyses changes in travel habits.
+61|significant|قابل توجه یا معنادار|adjective|significance, significantly|a significant difference|There was a significant gap between the groups.|The difference was statistically significant.
+61|indicate|نشان دادن|verb|indication, indicator|indicate a trend|The results indicate a shift in demand.|A single figure may not indicate a trend.
+61|estimate|برآورد کردن|verb|estimate, estimation|estimate the cost|Engineers estimated the cost of repairs.|The population is estimated to be two million.
+61|consistent|سازگار و همخوان|adjective|consistency, consistently|consistent with|The findings are consistent with earlier studies.|Her results were consistent across all three tests.
+62|proportion|سهمی از کل|noun|proportional, proportionally|a large proportion of|A large proportion of trips were made on foot.|The proportion rose from 20 to 35 per cent.
+62|fluctuate|نوسان داشتن|verb|fluctuation|fluctuate between two values|Prices fluctuated between £8 and £12.|Demand fluctuated throughout the year.
+62|gradual|تدریجی|adjective|gradually|a gradual increase|The chart shows a gradual increase in exports.|The recovery was gradual.
+62|roughly|تقریباً|adverb|rough, approximately|roughly a third|Roughly a third of workers cycled.|The two groups were roughly equal in size.
+62|respectively|به ترتیب ذکرشده|adverb|respective|30 and 40 respectively|May and June recorded 30 and 40 visits respectively.|The two sites opened in 2001 and 2008 respectively.
+63|justify|دلیل موجه آوردن برای|verb|justification, justified|justify a decision|The council must justify its decision.|Do the benefits justify the cost?
+63|outweigh|مهم‌تر یا بیشتر بودن از|verb|outweighed, outweighing|outweigh the drawbacks|The advantages outweigh the drawbacks.|Do the risks outweigh the benefits?
+63|whereas|در حالی که برای تقابل|conjunction|while|contrast two clauses|Sales rose, whereas profits fell.|I prefer quiet evenings, whereas my sister enjoys parties.
+63|despite|با وجود|preposition|in spite of|despite the fact that|Despite the rain, we kept walking.|Demand fell despite lower prices.
+63|consequence|پیامد|noun|consequently|an unintended consequence|The policy had an unintended consequence.|Longer queues were a direct consequence of the closure.
+63|contribute|سهم داشتن در|verb|contribution, contributor|contribute to|Poor lighting may contribute to accidents.|Several factors contributed to the decline.
+63|address|به مسئله‌ای رسیدگی کردن|verb|addressed, addressing|address a concern|The proposal addresses a major concern.|How should cities address housing shortages?

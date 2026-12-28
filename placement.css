@@ -1,0 +1,64 @@
+.placement {
+  max-width: 860px;
+  overflow-wrap: anywhere;
+}
+.placeTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 18px 0;
+}
+.placeTabs [aria-pressed="true"] {
+  background: var(--accent, #135849);
+  color: var(--accent-on, white);
+}
+.placement fieldset {
+  border: 0;
+  border-bottom: 1px solid var(--border, #87999044);
+  padding: 8px 0 16px;
+  margin: 18px 0;
+  min-width: 0;
+}
+.placement legend {
+  font-weight: 600;
+  line-height: 1.55;
+}
+.placement label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.placement label:has(:checked) {
+  background: var(--accent-soft, #d9f4e9);
+  color: var(--accent-ink, #134e42);
+}
+.placement input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: var(--accent, #135849);
+}
+.placement blockquote {
+  margin: 0;
+  line-height: 1.8;
+}
+.placement audio {
+  max-width: 100%;
+}
+.placement details {
+  padding: 10px 0;
+}
+.placement summary {
+  cursor: pointer;
+}
+.placement table {
+  width: 100%;
+  text-align: center;
+  margin: 15px 0;
+}
+.placement textarea {
+  min-height: 240px;
+}
