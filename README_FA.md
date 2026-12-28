@@ -1,6 +1,6 @@
 # Summit | آکادمی شخصی آیلتس طه
 
-> [English README & Architecture Overview](README.md) · [گزارش کالیبراسیون نمره‌دهی](CALIBRATION_FA.md) · [منابع واژگان](WORD_SOURCES.md)
+> [English README & Architecture Overview](README.md) · [گزارش کالیبراسیون نمره‌دهی](docs/CALIBRATION_FA.md) · [منابع واژگان](docs/WORD_SOURCES.md)
 
 ## شروع در ویندوز
 
@@ -55,7 +55,7 @@
 - در بخش `Writing task 1` و `Writing task 2` پس از تحویل آزمون، پاسخ نمونهٔ کامل سطح Band 7+ همراه با عبارات کلیدی و تحلیل فارسی (`Model response · پاسخ نمونه و تحلیل فارسی`) برای هر چهار آزمون جامع در دسترس است.
 - تمرین واژه‌های مشابه (`Commonly confused words`) اکنون شامل **۴۰ جفت واژه (۱۶۰ تمرین)** با مرور فاصله‌دار است.
 
-جزئیات معیارها، منابع و محدودیت‌ها در [گزارش تطبیق](CALIBRATION_FA.md) آمده است.
+جزئیات معیارها، منابع و محدودیت‌ها در [گزارش تطبیق](docs/CALIBRATION_FA.md) آمده است.
 
 ## حدود نسخهٔ فعلی
 

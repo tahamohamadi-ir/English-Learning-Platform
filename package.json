@@ -6,8 +6,8 @@
   "scripts": {
     "test": "vitest run",
     "build": "vite build",
-    "check": "tsc --noEmit --jsx react-jsx --moduleResolution bundler --module esnext --target es2022 --skipLibCheck --strict false main.tsx",
-    "smoke": "node smoke.mjs"
+    "check": "tsc --noEmit --jsx react-jsx --moduleResolution bundler --module esnext --target es2022 --skipLibCheck --strict false src/main.tsx",
+    "smoke": "node tests/e2e/smoke.mjs"
   },
   "keywords": [],
   "author": "",

@@ -4,7 +4,7 @@
 
 > **آکادمی شخصی و آفلاین آمادگی آیلتس آکادمیک (دوزبانهٔ انگلیسی و فارسی)** — همراه با برنامهٔ ۹۰ روزهٔ تطبیقی، بانک ۹٬۱۶۸ واژه‌ای و FSRS، ۱۱۸ مبحث گرامر، ۴ آزمون جامع زمان‌دار، صدای عصبی آفلاین Kokoro-82M، کشف زندهٔ مدل‌های رایگان **OpenRouter** و **OpenCode Zen**، و پوستهٔ بومی دسکتاپ ویندوز با Rust / Tauri 2.
 >
-> **Persian Docs:** [راهنمای کامل فارسی (README_FA.md)](README_FA.md) · [گزارش کالیبراسیون نمره‌دهی (CALIBRATION_FA.md)](CALIBRATION_FA.md) · [منابع واژگان (WORD_SOURCES.md)](WORD_SOURCES.md)
+> **Persian Docs:** [راهنمای کامل فارسی (README_FA.md)](README_FA.md) · [گزارش کالیبراسیون نمره‌دهی (docs/CALIBRATION_FA.md)](docs/CALIBRATION_FA.md) · [منابع واژگان (docs/WORD_SOURCES.md)](docs/WORD_SOURCES.md)
 
 ---
 
@@ -58,6 +58,47 @@
 
 ---
 
+## Project Structure
+
+```text
+English-Learning-Platform/
+├── src/
+│   ├── main.tsx              # App shell, navigation, 3-step Lesson/Quiz UX, Settings
+│   ├── components/           # React UI modules (Grammar, Vocabulary, Mock, WritingLab, CommandPalette...)
+│   ├── lib/                  # Domain logic, FSRS queues, reading/listening banks, AI provider helpers
+│   └── styles/               # Alpine Daylight (Light) & Midnight Fjord (Dark) design tokens & CSS
+├── backend/
+│   ├── server.py             # FastAPI local server, SQLite state, /api/health, /api/providers
+│   ├── launch.py             # Local Windows launcher (browser & LAN pairing mode)
+│   ├── ai_providers.py       # Multi-provider router (OpenRouter, OpenCode Zen, Gemini, OpenAI, Custom)
+│   ├── examiner.py           # Writing & Speaking rubric evaluator + acoustic evidence
+│   ├── acoustics.py          # Praat pitch/pause analysis & Wav2Vec2 ONNX phoneme alignment
+│   ├── tts_engine.py         # Kokoro-82M (default offline), Edge Neural, Gemini TTS, Piper fallback
+│   └── ...                   # correction, drill, word_coach, speech_api, deck_import, study_archive
+├── data/                     # Static curriculum, grammar, lexicon overlays, timings & exam banks (.txt/.json)
+├── scripts/
+│   ├── audio/                # TTS rendering, audit, detail/placement audio, phoneme model installer
+│   ├── benchmarks/           # Official/typed Writing, Speaking & SpeechOcean762 evaluation scripts
+│   └── lexicon/              # Lexicon builder, OCR/corpus audits, pattern publisher, TLS phone check
+├── tests/
+│   ├── unit/                 # 28 Vitest test files (93 unit tests)
+│   ├── backend/              # 21 Pytest files (109 backend/AI/TTS tests)
+│   └── e2e/                  # 23 Playwright browser QA scripts
+├── src-tauri/                # Rust / Tauri 2 native Windows desktop shell & System Tray
+├── public/                   # Offline Vazirmatn fonts, rendered MP3/WAV audio, lexicon packs & notices
+├── docs/                     # CALIBRATION_FA.md, WORD_SOURCES.md, and README screenshots
+├── index.html
+├── package.json
+├── vite.config.ts
+├── requirements.txt
+├── pyproject.toml
+├── Start Summit.cmd
+├── Pair phone.cmd
+└── Create Desktop Shortcut.cmd
+```
+
+---
+
 ## Hybrid Architecture
 
 | Layer | Stack | Responsibility |
@@ -78,7 +119,7 @@ All online calls require **explicit per-request user confirmation** — no silen
 - **Google Gemini**, **OpenAI** (including optional opt-in direct audio assessment with `gpt-audio-1.5`), and **Custom OpenAI-compatible** endpoints (HTTPS remote or `localhost` / `127.0.0.1`).
 - Automatic JSON compatibility layer: strips `<think>...</think>` blocks, Markdown code fences, and prose wrappers, and retries once without `response_format` when a free model rejects strict JSON mode.
 
-> **Honest Calibration Note:** On local benchmarks (`CALIBRATION_FA.md`), both `qwen3.5:4b` and `qwen3.5:9b` compressed Band 7+ essays toward 5.0–6.0 (`MAE ≈ 1.44` on 16 typed essays, `0/8` Band 7+ detected). Use AI bands as practice feedback rather than official score predictions, and benchmark stronger online models before relying on band estimates.
+> **Honest Calibration Note:** On local benchmarks ([docs/CALIBRATION_FA.md](docs/CALIBRATION_FA.md)), both `qwen3.5:4b` and `qwen3.5:9b` compressed Band 7+ essays toward 5.0–6.0 (`MAE ≈ 1.44` on 16 typed essays, `0/8` Band 7+ detected). Use AI bands as practice feedback rather than official score predictions, and benchmark stronger online models before relying on band estimates.
 
 ---
 
@@ -120,7 +161,7 @@ uv pip install -r requirements.txt
 ```
 Or run directly:
 ```powershell
-.venv\Scripts\python.exe server.py
+.venv\Scripts\python.exe backend\server.py
 ```
 
 ### 4. Build Native Windows Desktop App (Optional)
@@ -136,14 +177,14 @@ For privacy, size, and copyright reasons, personal data and large model weights 
 - `private/` — SQLite study database, user recordings, `course.json`, personal `speak/Track *.mp3` audio, and downloaded model weights (Kokoro-82M ONNX, Piper voices, Wav2Vec2 phoneme ONNX).
 - `../Books/` — Personal PDF reference books.
 - `Summit Desktop.exe` and `src-tauri/target/` — Compiled binaries (build locally from source).
-- Run `.venv\Scripts\python.exe install_phones.py` to download the pinned Wav2Vec2 ONNX phoneme model with SHA-256 verification.
+- Run `.venv\Scripts\python.exe scripts\audio\install_phones.py` to download the pinned Wav2Vec2 ONNX phoneme model with SHA-256 verification.
 
 ### Regenerating Neural Audio
 ```powershell
-.venv\Scripts\python.exe make_detail_audio.py --engine kokoro
-.venv\Scripts\python.exe make_placement_audio.py --engine kokoro
-.venv\Scripts\python.exe render.py --engine kokoro --force
-.venv\Scripts\python.exe audit.py
+.venv\Scripts\python.exe scripts\audio\make_detail_audio.py --engine kokoro
+.venv\Scripts\python.exe scripts\audio\make_placement_audio.py --engine kokoro
+.venv\Scripts\python.exe scripts\audio\render.py --engine kokoro --force
+.venv\Scripts\python.exe scripts\audio\audit.py
 ```
 Pass `--engine edge` or `--engine gemini` to synthesize with Microsoft Edge Neural or Gemini 2.5 Flash TTS instead.
 
@@ -163,10 +204,10 @@ npm run build
 # Rust / Tauri launcher unit tests
 cargo test --manifest-path src-tauri/Cargo.toml
 
-# End-to-end Playwright QA (while server.py is running)
+# End-to-end Playwright QA (while backend/server.py is running)
 npm run smoke
-node grammar-browser.mjs
-node validate.mjs
+node tests/e2e/grammar-browser.mjs
+node tests/e2e/validate.mjs
 ```
 
 ---

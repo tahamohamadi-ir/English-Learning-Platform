@@ -35,7 +35,9 @@ impl ManagedProcesses {
 }
 
 fn is_academy_dir(dir: &Path) -> bool {
-    dir.join("server.py").is_file() && dir.join(".venv").join("Scripts").join("python.exe").is_file()
+    let has_server =
+        dir.join("backend").join("server.py").is_file() || dir.join("server.py").is_file();
+    has_server && dir.join(".venv").join("Scripts").join("python.exe").is_file()
 }
 
 fn find_academy_root(start: &Path) -> Option<PathBuf> {
@@ -125,8 +127,13 @@ fn maybe_spawn_ollama() -> Option<Child> {
 
 fn spawn_server(root: &Path, port: u16) -> Option<Child> {
     let python = root.join(".venv").join("Scripts").join("python.exe");
+    let server_script = if root.join("backend").join("server.py").is_file() {
+        "backend/server.py"
+    } else {
+        "server.py"
+    };
     let mut cmd = Command::new(python);
-    cmd.arg("server.py")
+    cmd.arg(server_script)
         .current_dir(root)
         .env("SUMMIT_PORT", port.to_string());
     #[cfg(windows)]
@@ -318,8 +325,10 @@ mod tests {
     fn finds_academy_root_from_project_and_subdir() {
         let base = std::env::temp_dir().join(format!("summit_test_{}", std::process::id()));
         let venv = base.join(".venv").join("Scripts");
+        let backend = base.join("backend");
         std::fs::create_dir_all(&venv).unwrap();
-        std::fs::write(base.join("server.py"), "").unwrap();
+        std::fs::create_dir_all(&backend).unwrap();
+        std::fs::write(backend.join("server.py"), "").unwrap();
         std::fs::write(venv.join("python.exe"), "").unwrap();
         let nested = base.join("src-tauri").join("target").join("release");
         std::fs::create_dir_all(&nested).unwrap();

@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+pythonpath = [".", "backend", "scripts/benchmarks", "scripts/lexicon", "scripts/audio"]
+testpaths = ["tests/backend"]
+norecursedirs = ["private", "node_modules", ".venv", "src-tauri", "dist", ".git"]
